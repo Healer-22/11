@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>铝的生活碎记 - 段祥铝的个人生活记录</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="overlay" id="overlay"></div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">铝的生活碎记</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active-page">首页</a></li>
+            <li><a href="about.html">关于我</a></li>
+            <li><a href="campus.html">校园日常</a></li>
+            <li><a href="hobbies.html">兴趣爱好</a></li>
+            <li><a href="essays.html">生活随笔</a></li>
+            <li><a href="contact.html">留言联系</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="菜单">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- ===== 1. 全屏英雄区 ===== -->
+    <section class="hero-fullscreen" id="home">
+        <!-- 动态粒子画布 -->
+        <canvas id="particleCanvas"></canvas>
+        <!-- 网格线背景 -->
+        <div class="hero-grid-bg"></div>
+
+        <!-- 主内容 -->
+        <div class="hero-content">
+            <h1>欢迎来到我的个人网站</h1>
+            <p class="hero-name">你好，我是 <span>段祥铝</span></p>
+            <p class="typing-line">大数据专业在读学生 | 热爱记录平凡日常</p>
+            <p class="hero-student-id">学号：23110941054</p>
+            <a href="#quicknav" class="hero-btn">
+                探索我的生活 <span style="font-size:1.1rem;">→</span>
+            </a>
+        </div>
+
+        <!-- 呼吸箭头 -->
+        <div class="hero-scroll-arrow" onclick="document.getElementById('quicknav').scrollIntoView({behavior:'smooth'})" title="向下滚动">
+            ↓
+        </div>
+    </section>
+
+    <!-- ===== 2. 快速导航区 ===== -->
+    <section class="section quick-nav" id="quicknav">
+        <h2 class="section-title">📂 探索我的生活</h2>
+        <p class="section-subtitle">点击卡片，走进我的数字世界</p>
+        <div class="quick-nav-grid fade-up">
+            <a href="campus.html" class="quick-nav-card">
+                <div class="qn-icon">🏫</div>
+                <h4>校园日常</h4>
+                <p>课堂学习 · 校园风景 · 三餐美食 · 课余活动</p>
+            </a>
+            <a href="hobbies.html" class="quick-nav-card">
+                <div class="qn-icon">💙</div>
+                <h4>兴趣爱好</h4>
+                <p>休闲爱好 · 小众爱好 · 闲暇习惯</p>
+            </a>
+            <a href="essays.html" class="quick-nav-card">
+                <div class="qn-icon">✍️</div>
+                <h4>生活随笔</h4>
+                <p>碎碎念 · 校园随感 · 读书观影 · 成长思考</p>
+            </a>
+            <a href="contact.html" class="quick-nav-card">
+                <div class="qn-icon">📬</div>
+                <h4>留言联系</h4>
+                <p>给我留言 · 联系方式 · 一起交流</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== 3. 个人数据看板 ===== -->
+    <section class="section stats-section" id="stats">
+        <h2 class="section-title">📊 我的数据足迹</h2>
+        <p class="section-subtitle">用数字记录成长——每一个数字背后都是一段故事</p>
+        <div class="stats-grid fade-up" id="statsGrid">
+            <div class="stat-card">
+                <div class="stat-icon">💻</div>
+                <div class="stat-number"><span class="counter" data-target="12000">0</span>+</div>
+                <div class="stat-label">累计编写 Python 代码行数</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">📊</div>
+                <div class="stat-number"><span class="counter" data-target="8">0</span></div>
+                <div class="stat-label">完成数据分析项目数</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">📖</div>
+                <div class="stat-number"><span class="counter" data-target="32">0</span></div>
+                <div class="stat-label">阅读技术与人文书籍</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 4. 最新动态预览 ===== -->
+    <section class="section" style="background:#fff;min-height:auto;padding-top:60px;padding-bottom:60px;">
+        <h2 class="section-title">📌 最新动态</h2>
+        <p class="section-subtitle">最近更新的生活片段</p>
+        <div class="preview-mini-grid fade-up">
+            <a href="essay-campus.html" class="preview-mini-card">
+                <img src="https://picsum.photos/seed/preview1/280/200" alt="最新随笔" loading="lazy">
+                <div class="pm-info">
+                    <span class="pm-label">📝 最新随笔</span>
+                    <h5>雨后听心湖</h5>
+                    <p>今天下了一场透雨，傍晚去湖边散步。荷叶上滚动着晶莹的水珠...</p>
+                </div>
+            </a>
+            <a href="hobby-leisure.html" class="preview-mini-card">
+                <img src="https://picsum.photos/seed/preview2/280/200" alt="最新摄影" loading="lazy">
+                <div class="pm-info">
+                    <span class="pm-label">📷 最新摄影</span>
+                    <h5>教室窗外的夕阳</h5>
+                    <p>下午最后一节课，阳光把整个教室染成金色——抓拍到这张...</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p class="copyright">©2026 段祥铝 个人生活记录网站</p>
+        <p class="info">学号：23110941054 | 数据科学与大数据技术专业</p>
+        <p class="tech">网站技术：HTML + CSS + 原生 JavaScript + Canvas</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+
+    <script>
+        // ===== 导航栏 & 回到顶部 =====
+        const navbar=document.getElementById('navbar'),backToTop=document.getElementById('backToTop');
+        window.addEventListener('scroll',function(){
+            if(window.scrollY>60)navbar.classList.add('scrolled');else navbar.classList.remove('scrolled');
+            if(window.scrollY>500)backToTop.classList.add('visible');else backToTop.classList.remove('visible');
+        });
+        backToTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+        // ===== 汉堡菜单 =====
+        const hamburger=document.getElementById('hamburger'),navLinks=document.getElementById('navLinks'),overlay=document.getElementById('overlay');
+        hamburger.addEventListener('click',function(){
+            hamburger.classList.toggle('active');navLinks.classList.toggle('active');overlay.classList.toggle('active');
+            document.body.style.overflow=navLinks.classList.contains('active')?'hidden':'';
+        });
+        overlay.addEventListener('click',function(){
+            hamburger.classList.remove('active');navLinks.classList.remove('active');overlay.classList.remove('active');
+            document.body.style.overflow='';
+        });
+        function closeMenu(){
+            hamburger.classList.remove('active');navLinks.classList.remove('active');overlay.classList.remove('active');
+            document.body.style.overflow='';
+        }
+
+        // ===== 粒子背景 =====
+        const canvas=document.getElementById('particleCanvas');
+        const ctx=canvas.getContext('2d');
+        let w,h;
+
+        function resizeCanvas(){
+            w=canvas.width=canvas.offsetWidth;
+            h=canvas.height=canvas.offsetHeight;
+        }
+        resizeCanvas();
+        window.addEventListener('resize',resizeCanvas);
+
+        const particles=[];
+        const PARTICLE_COUNT=50;
+
+        class Particle{
+            constructor(){
+                this.x=Math.random()*w;
+                this.y=Math.random()*h;
+                this.size=Math.random()*3+1;
+                this.speedX=(Math.random()-0.5)*0.6;
+                this.speedY=(Math.random()-0.5)*0.6;
+                this.alpha=Math.random()*0.4+0.2;
+            }
+            update(){
+                this.x+=this.speedX;
+                this.y+=this.speedY;
+                if(this.x<0)this.x=w;
+                if(this.x>w)this.x=0;
+                if(this.y<0)this.y=h;
+                if(this.y>h)this.y=0;
+                this.alpha=0.2+Math.sin(Date.now()*0.002+this.x)*0.15;
+            }
+            draw(){
+                ctx.beginPath();
+                ctx.arc(this.x,this.y,this.size,0,Math.PI*2);
+                ctx.fillStyle=`rgba(135,206,235,${this.alpha})`;
+                ctx.fill();
+                // 光晕
+                ctx.beginPath();
+                ctx.arc(this.x,this.y,this.size*2.5,0,Math.PI*2);
+                ctx.fillStyle=`rgba(135,206,235,${this.alpha*0.25})`;
+                ctx.fill();
+            }
+        }
+
+        for(let i=0;i<PARTICLE_COUNT;i++)particles.push(new Particle());
+
+        function animateParticles(){
+            ctx.clearRect(0,0,w,h);
+            particles.forEach(p=>{p.update();p.draw();});
+            // 连线（距离近的粒子之间）
+            for(let i=0;i<particles.length;i++){
+                for(let j=i+1;j<particles.length;j++){
+                    const dx=particles[i].x-particles[j].x;
+                    const dy=particles[i].y-particles[j].y;
+                    const dist=Math.sqrt(dx*dx+dy*dy);
+                    if(dist<120){
+                        ctx.beginPath();
+                        ctx.moveTo(particles[i].x,particles[i].y);
+                        ctx.lineTo(particles[j].x,particles[j].y);
+                        ctx.strokeStyle=`rgba(135,206,235,${0.08*(1-dist/120)})`;
+                        ctx.lineWidth=0.6;
+                        ctx.stroke();
+                    }
+                }
+            }
+            requestAnimationFrame(animateParticles);
+        }
+        animateParticles();
+
+        // ===== 滚动渐显 =====
+        const fadeEls=document.querySelectorAll('.fade-up');
+        const fadeObserver=new IntersectionObserver(entries=>{
+            entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');fadeObserver.unobserve(e.target);}});
+        },{threshold:0.15});
+        fadeEls.forEach(el=>fadeObserver.observe(el));
+
+        // ===== 数字滚动动画 =====
+        const counters=document.querySelectorAll('.counter');
+        let counterAnimated=false;
+        const statsGrid=document.getElementById('statsGrid');
+        const counterObserver=new IntersectionObserver(entries=>{
+            entries.forEach(e=>{
+                if(e.isIntersecting&&!counterAnimated){
+                    counterAnimated=true;
+                    counters.forEach(c=>{
+                        const target=+c.getAttribute('data-target');
+                        const duration=1800,start=0,startTime=performance.now();
+                        function update(now){
+                            const elapsed=now-startTime,progress=Math.min(elapsed/duration,1);
+                            const eased=1-Math.pow(1-progress,3);
+                            c.textContent=Math.floor(eased*(target-start)+start);
+                            if(progress<1)requestAnimationFrame(update);else c.textContent=target;
+                        }
+                        requestAnimationFrame(update);
+                    });
+                }
+            });
+        },{threshold:0.5});
+        if(statsGrid)counterObserver.observe(statsGrid);
+    </script>
+
+</body>
+</html>

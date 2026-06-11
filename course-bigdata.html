@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>大数据技术基础 - 铝的生活碎记</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="overlay" id="overlay"></div>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">铝的生活碎记</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="about.html">关于我</a></li>
+            <li><a href="campus.html">校园日常</a></li>
+            <li><a href="hobbies.html">兴趣爱好</a></li>
+            <li><a href="essays.html">生活随笔</a></li>
+            <li><a href="contact.html">留言联系</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="菜单">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <section class="section course-detail" id="course">
+        <div class="breadcrumb">
+            <a href="index.html">首页</a><span>›</span><a href="campus.html">校园日常</a><span>›</span><a href="courses.html">课堂学习</a><span>›</span>大数据技术基础
+        </div>
+
+        <div class="course-header">
+            <span class="course-badge">☁️ 专业核心课</span>
+            <h2 class="section-title">大数据技术基础</h2>
+            <p>从单机到集群，打开分布式计算的大门</p>
+        </div>
+
+        <div class="knowledge-sections">
+
+            <!-- 知识内容 -->
+            <div class="knowledge-block">
+                <div class="block-icon">📖</div>
+                <h3>一、知识内容</h3>
+                <ul>
+                    <li><strong>大数据概念与生态：</strong>大数据 4V 特征（Volume / Velocity / Variety / Value）、Hadoop 生态圈全景</li>
+                    <li><strong>HDFS 分布式文件系统：</strong>NameNode / DataNode 架构、数据分块存储、副本机制与容错</li>
+                    <li><strong>MapReduce 编程模型：</strong>Map 阶段与 Reduce 阶段原理、Shuffle 过程、WordCount 经典案例</li>
+                    <li><strong>Spark 核心组件：</strong>RDD 弹性分布式数据集、Spark SQL、DataFrame 操作、与 Pandas 的对比</li>
+                    <li><strong>分布式计算思想：</strong>数据本地性、并行度调优、广播变量与累加器</li>
+                    <li><strong>Linux 基础操作：</strong>常用命令、Shell 脚本、集群环境部署基础</li>
+                </ul>
+            </div>
+
+            <!-- 学习方法 -->
+            <div class="knowledge-block">
+                <div class="block-icon">💡</div>
+                <h3>二、学习方法</h3>
+                <ul>
+                    <li><strong>虚拟机环境搭建：</strong>在本地用 VirtualBox + CentOS 搭建 Hadoop 伪分布式环境，亲手配置体验</li>
+                    <li><strong>从 WordCount 开始：</strong>理解 MapReduce 的"分而治之"思想，再逐步过渡到 Spark 更简洁的 API</li>
+                    <li><strong>画架构图：</strong>每学一个组件先画出它的架构图，理解数据流向和组件间的通信方式</li>
+                    <li><strong>对比单机思维：</strong>遇到问题先想"如果数据量是 100G 单机跑不动怎么办"，再用分布式思路解决</li>
+                    <li><strong>关注官方文档：</strong>Hadoop 和 Spark 的官方文档是最好的一手资料，直接看英文原版</li>
+                </ul>
+                <div class="highlight-box">
+                    💬 <strong>个人心得：</strong>大数据技术的核心思想是"分而治之"——把大问题拆成小问题、分给多台机器一起算。理解了这一点，学什么框架都不会跑偏。
+                </div>
+            </div>
+
+            <!-- 学习感悟 -->
+            <div class="knowledge-block">
+                <div class="block-icon">✍️</div>
+                <h3>三、学习感悟</h3>
+                <ul>
+                    <li>第一次成功启动 HDFS 并在浏览器中看到 NameNode 管理界面时，觉得自己像一个"数据指挥官"</li>
+                    <li>环境搭建是最痛苦的阶段，各种版本不兼容、端口冲突，但熬过去之后再看那些报错都觉得亲切</li>
+                    <li>从 Pandas 到 Spark DataFrame 的过渡很顺畅，这让我意识到学好基础（Python + SQL）对后续进阶有多重要</li>
+                    <li>大数据的"大"不只体现在数据量上，更体现在思维方式上——从"我能处理多少"变成"我需要多少资源"</li>
+                    <li>这门课让我对"数据科学与大数据技术"这个专业名字中的"大数据"三个字有了真切的感受，不再只是一个遥远的概念</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p class="copyright">©2026 段祥铝 个人生活记录网站</p>
+        <p class="info">学号：23110941054 | 数据科学与大数据技术专业</p>
+        <p class="tech">网站技术：HTML + CSS + 原生 JavaScript</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 60) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+            if (window.scrollY > 500) backToTop.classList.add('visible');
+            else backToTop.classList.remove('visible');
+        });
+        backToTop.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        const overlay = document.getElementById('overlay');
+        hamburger.addEventListener('click', function() {
+            hamburger.classList.toggle('active');
+            navLinks.classList.toggle('active');
+            overlay.classList.toggle('active');
+            document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
+        });
+        overlay.addEventListener('click', function() {
+            hamburger.classList.remove('active');
+            navLinks.classList.remove('active');
+            overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+        function closeMenu() {
+            hamburger.classList.remove('active');
+            navLinks.classList.remove('active');
+            overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+    </script>
+
+</body>
+</html>

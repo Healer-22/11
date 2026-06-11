@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>课堂学习 - 铝的生活碎记</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="overlay" id="overlay"></div>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">铝的生活碎记</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="about.html">关于我</a></li>
+            <li><a href="campus.html">校园日常</a></li>
+            <li><a href="hobbies.html">兴趣爱好</a></li>
+            <li><a href="essays.html">生活随笔</a></li>
+            <li><a href="contact.html">留言联系</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="菜单">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <section class="section courses-overview" id="courses">
+        <!-- 面包屑导航 -->
+        <div class="breadcrumb">
+            <a href="index.html">首页</a><span>›</span><a href="campus.html">校园日常</a><span>›</span>课堂学习
+        </div>
+
+        <h2 class="section-title">📚 课堂学习</h2>
+        <p class="section-subtitle">数据科学与大数据技术 · 专业课知识体系</p>
+
+        <div class="course-grid">
+            <!-- Python数据分析 -->
+            <div class="course-card">
+                <div class="course-icon">🐍</div>
+                <h4>Python 数据分析</h4>
+                <p>掌握 Pandas、NumPy、Matplotlib 等核心库，用 Python 进行数据清洗、处理与统计分析，从零搭建数据分析流程。</p>
+                <a href="course-python.html" class="course-link">进入课程 →</a>
+            </div>
+
+            <!-- 数据库原理 -->
+            <div class="course-card">
+                <div class="course-icon">🗄️</div>
+                <h4>数据库原理</h4>
+                <p>学习关系型数据库设计、SQL 查询优化、MySQL 实战操作，理解数据存储的底层逻辑与范式理论。</p>
+                <a href="course-database.html" class="course-link">进入课程 →</a>
+            </div>
+
+            <!-- 数据可视化 -->
+            <div class="course-card">
+                <div class="course-icon">📊</div>
+                <h4>数据可视化</h4>
+                <p>从图表设计原则到 ECharts / Tableau 工具实战，学会用视觉语言讲好数据故事，让数据"会说话"。</p>
+                <a href="course-visualization.html" class="course-link">进入课程 →</a>
+            </div>
+
+            <!-- 大数据技术基础 -->
+            <div class="course-card">
+                <div class="course-icon">☁️</div>
+                <h4>大数据技术基础</h4>
+                <p>了解 Hadoop、Spark 生态体系，学习分布式计算思想，搭建大数据处理环境，感受"数据爆炸"时代的技术魅力。</p>
+                <a href="course-bigdata.html" class="course-link">进入课程 →</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p class="copyright">©2026 段祥铝 个人生活记录网站</p>
+        <p class="info">学号：23110941054 | 数据科学与大数据技术专业</p>
+        <p class="tech">网站技术：HTML + CSS + 原生 JavaScript</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 60) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+            if (window.scrollY > 500) backToTop.classList.add('visible');
+            else backToTop.classList.remove('visible');
+        });
+        backToTop.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        const overlay = document.getElementById('overlay');
+        hamburger.addEventListener('click', function() {
+            hamburger.classList.toggle('active');
+            navLinks.classList.toggle('active');
+            overlay.classList.toggle('active');
+            document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
+        });
+        overlay.addEventListener('click', function() {
+            hamburger.classList.remove('active');
+            navLinks.classList.remove('active');
+            overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+        function closeMenu() {
+            hamburger.classList.remove('active');
+            navLinks.classList.remove('active');
+            overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+    </script>
+
+</body>
+</html>

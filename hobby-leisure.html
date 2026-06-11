@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>休闲爱好 - 铝的生活碎记</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="overlay" id="overlay"></div>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">铝的生活碎记</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="about.html">关于我</a></li>
+            <li><a href="campus.html">校园日常</a></li>
+            <li><a href="hobbies.html">兴趣爱好</a></li>
+            <li><a href="essays.html">生活随笔</a></li>
+            <li><a href="contact.html">留言联系</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="菜单">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <a href="index.html" class="home-btn-top" title="返回首页">🏠 返回首页</a>
+
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">✕</button>
+        <img src="" alt="大图查看" id="lightboxImg">
+    </div>
+
+    <section class="section food" id="leisure">
+        <div class="breadcrumb">
+            <a href="index.html">首页</a><span>›</span><a href="hobbies.html">兴趣爱好</a><span>›</span>休闲爱好
+        </div>
+
+        <!-- ===== 一、头部横幅 ===== -->
+        <div class="food-banner">
+            <img src="https://picsum.photos/seed/leisure-banner/1000/430" alt="耳机与相机" loading="lazy">
+            <div class="banner-overlay">
+                <h2>🎧 独处时光 · 我的小确幸</h2>
+                <p>在属于自己的时间里，做喜欢的事，成为更好的自己</p>
+            </div>
+        </div>
+
+        <!-- 分类锚点导航 -->
+        <div class="food-cat-nav">
+            <a href="#music">🎵 音乐角落</a>
+            <a href="#walk">🚶 散步随拍</a>
+            <a href="#doc">🎬 纪录片清单</a>
+            <a href="#photo">📷 摄影日常</a>
+        </div>
+
+        <!-- ===== 二、爱好分区 ===== -->
+
+        <!-- 板块1：音乐角落 -->
+        <h3 class="food-section-title" id="music">🎵 音乐角落</h3>
+        <p class="section-subtitle">耳机是我的结界——戴上它，整个世界都安静下来 <span style="color:var(--accent-orange);font-size:0.8rem;">🎧 点击歌曲卡片即可播放</span></p>
+
+        <!-- 子板块A：月度循环歌单 -->
+        <h4 style="text-align:center;color:var(--text-black);margin-bottom:20px;font-size:1rem;">📋 本月循环 TOP5 · 2026年6月</h4>
+        <div class="food-grid" id="playlist-monthly">
+            <!-- 歌曲1 -->
+            <div class="food-card music-card-enhanced" data-song="安和桥" data-artist="宋冬野"
+                 data-music-url="https://y.qq.com/n/ryqq/songDetail/0039MnYh2dG8xQ">
+                <div class="food-info" style="padding-bottom:12px;">
+                    <h4>🎹 安和桥</h4>
+                    <p style="font-size:0.82rem;color:#888;">宋冬野</p>
+                    <p style="font-size:0.8rem;color:#aaa;margin-top:2px;">"让我再看你一眼，从南到北"</p>
+                    <button class="play-btn-mini" onclick="event.stopPropagation(); playMusic(this)" data-song="安和桥" data-artist="宋冬野"
+                            data-music-url="https://y.qq.com/n/ryqq/songDetail/0039MnYh2dG8xQ">
+                        ▶ 播放
+                    </button>
+                    <span class="food-tag" style="margin-left:6px;">🎵 深夜循环</span>
+                </div>
+            </div>
+            <!-- 歌曲2 -->
+            <div class="food-card music-card-enhanced" data-song="晴天" data-artist="周杰伦"
+                 data-music-url="https://y.qq.com/n/ryqq/songDetail/001BLpXF2DyJe2">
+                <div class="food-info" style="padding-bottom:12px;">
+                    <h4>🎻 晴天</h4>
+                    <p style="font-size:0.82rem;color:#888;">周杰伦</p>
+                    <p style="font-size:0.8rem;color:#aaa;margin-top:2px;">"从前从前，有个人爱你很久"</p>
+                    <button class="play-btn-mini" onclick="event.stopPropagation(); playMusic(this)" data-song="晴天" data-artist="周杰伦"
+                            data-music-url="https://y.qq.com/n/ryqq/songDetail/001BLpXF2DyJe2">
+                        ▶ 播放
+                    </button>
+                    <span class="food-tag" style="margin-left:6px;">🎵 青春记忆</span>
+                </div>
+            </div>
+            <!-- 歌曲3 -->
+            <div class="food-card music-card-enhanced" data-song="平凡之路" data-artist="朴树"
+                 data-music-url="https://y.qq.com/n/ryqq/songDetail/001BxqgP1Ua4F8">
+                <div class="food-info" style="padding-bottom:12px;">
+                    <h4>🎤 平凡之路</h4>
+                    <p style="font-size:0.82rem;color:#888;">朴树</p>
+                    <p style="font-size:0.8rem;color:#aaa;margin-top:2px;">"我曾经跨过山和大海"</p>
+                    <button class="play-btn-mini" onclick="event.stopPropagation(); playMusic(this)" data-song="平凡之路" data-artist="朴树"
+                            data-music-url="https://y.qq.com/n/ryqq/songDetail/001BxqgP1Ua4F8">
+                        ▶ 播放
+                    </button>
+                    <span class="food-tag" style="margin-left:6px;">🎵 迷茫解药</span>
+                </div>
+            </div>
+            <!-- 歌曲4 -->
+            <div class="food-card music-card-enhanced" data-song="起风了" data-artist="买辣椒也用券"
+                 data-music-url="https://y.qq.com/n/ryqq/songDetail/002aCais2pDCYf">
+                <div class="food-info" style="padding-bottom:12px;">
+                    <h4>🍃 起风了</h4>
+                    <p style="font-size:0.82rem;color:#888;">买辣椒也用券</p>
+                    <p style="font-size:0.8rem;color:#aaa;margin-top:2px;">"我曾将青春翻涌成她"</p>
+                    <button class="play-btn-mini" onclick="event.stopPropagation(); playMusic(this)" data-song="起风了" data-artist="买辣椒也用券"
+                            data-music-url="https://y.qq.com/n/ryqq/songDetail/002aCais2pDCYf">
+                        ▶ 播放
+                    </button>
+                    <span class="food-tag" style="margin-left:6px;">🎵 散步必备</span>
+                </div>
+            </div>
+            <!-- 歌曲5 -->
+            <div class="food-card music-card-enhanced" data-song="曾经的你" data-artist="许巍"
+                 data-music-url="https://y.qq.com/n/ryqq/songDetail/003HjW8h3kE5oB">
+                <div class="food-info" style="padding-bottom:12px;">
+                    <h4>🎸 曾经的你</h4>
+                    <p style="font-size:0.82rem;color:#888;">许巍</p>
+                    <p style="font-size:0.8rem;color:#aaa;margin-top:2px;">"曾梦想仗剑走天涯"</p>
+                    <button class="play-btn-mini" onclick="event.stopPropagation(); playMusic(this)" data-song="曾经的你" data-artist="许巍"
+                            data-music-url="https://y.qq.com/n/ryqq/songDetail/003HjW8h3kE5oB">
+                        ▶ 播放
+                    </button>
+                    <span class="food-tag" style="margin-left:6px;">🎵 自由之声</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 子板块B：我的宝藏歌手 -->
+        <h4 style="text-align:center;color:var(--text-black);margin:36px 0 20px;font-size:1rem;">🌟 我的宝藏歌手</h4>
+        <div class="food-grid" id="playlist-singers">
+            <div class="food-card music-card-enhanced" data-song="七里香" data-artist="周杰伦"
+                 data-music-url="https://y.qq.com/n/ryqq/songDetail/004Z8Ihr0IuHDF">
+                <img src="https://picsum.photos/seed/singer-jay/400/300" alt="周杰伦" loading="lazy" style="aspect-ratio:16/9;object-fit:cover;">
+                <div class="food-info" style="padding-bottom:12px;">
+                    <h4>🎤 周杰伦</h4>
+                    <p style="font-size:0.82rem;color:#888;">华语乐坛传奇 · 陪伴整个青春</p>
+                    <p style="font-size:0.8rem;color:#aaa;margin-top:2px;">推荐：《七里香》《稻香》《夜曲》</p>
+                    <button class="play-btn-mini" onclick="event.stopPropagation(); playMusic(this)" data-song="七里香" data-artist="周杰伦"
+                            data-music-url="https://y.qq.com/n/ryqq/songDetail/004Z8Ihr0IuHDF">
+                        ▶ 试听《七里香》
+                    </button>
+                </div>
+            </div>
+            <div class="food-card music-card-enhanced" data-song="消愁" data-artist="毛不易"
+                 data-music-url="https://y.qq.com/n/ryqq/songDetail/0035VwZR0uM1lF">
+                <img src="https://picsum.photos/seed/singer-mao/400/300" alt="毛不易" loading="lazy" style="aspect-ratio:16/9;object-fit:cover;">
+                <div class="food-info" style="padding-bottom:12px;">
+                    <h4>🎤 毛不易</h4>
+                    <p style="font-size:0.82rem;color:#888;">温柔的叙事者 · 每首歌词都像一首诗</p>
+                    <p style="font-size:0.8rem;color:#aaa;margin-top:2px;">推荐：《消愁》《像我这样的人》</p>
+                    <button class="play-btn-mini" onclick="event.stopPropagation(); playMusic(this)" data-song="消愁" data-artist="毛不易"
+                            data-music-url="https://y.qq.com/n/ryqq/songDetail/0035VwZR0uM1lF">
+                        ▶ 试听《消愁》
+                    </button>
+                </div>
+            </div>
+            <div class="food-card music-card-enhanced" data-song="年少有为" data-artist="李荣浩"
+                 data-music-url="https://y.qq.com/n/ryqq/songDetail/000jLaeF3CgUqH">
+                <img src="https://picsum.photos/seed/singer-li/400/300" alt="李荣浩" loading="lazy" style="aspect-ratio:16/9;object-fit:cover;">
+                <div class="food-info" style="padding-bottom:12px;">
+                    <h4>🎤 李荣浩</h4>
+                    <p style="font-size:0.82rem;color:#888;">全能唱作人 · 旋律里藏着故事</p>
+                    <p style="font-size:0.8rem;color:#aaa;margin-top:2px;">推荐：《年少有为》《麻雀》</p>
+                    <button class="play-btn-mini" onclick="event.stopPropagation(); playMusic(this)" data-song="年少有为" data-artist="李荣浩"
+                            data-music-url="https://y.qq.com/n/ryqq/songDetail/000jLaeF3CgUqH">
+                        ▶ 试听《年少有为》
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 板块2：散步随拍 -->
+        <h3 class="food-section-title" id="walk">🚶 散步随拍</h3>
+        <p class="section-subtitle">一个人走路，是和世界单独约会的最好方式</p>
+        <div class="food-grid">
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/walk1/800/600')">
+                <img src="https://picsum.photos/seed/walk1/400/300" alt="散步随拍1" loading="lazy">
+                <div class="food-info">
+                    <h4>🌅 听心湖落日</h4>
+                    <p>每天晚餐后绕湖一圈，看天色从蓝变橘再变紫——这是我一天中最放松的半小时</p>
+                    <span class="food-tag">🚶 每日仪式</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/walk2/800/600')">
+                <img src="https://picsum.photos/seed/walk2/400/300" alt="散步随拍2" loading="lazy">
+                <div class="food-info">
+                    <h4>🌳 雨后林荫道</h4>
+                    <p>下过雨的梧桐道空气里混合着泥土和叶子的清香——大口呼吸的每一口都是治愈</p>
+                    <span class="food-tag">🚶 雨后限定</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/walk3/800/600')">
+                <img src="https://picsum.photos/seed/walk3/400/300" alt="散步随拍3" loading="lazy">
+                <div class="food-info">
+                    <h4>🐱 偶遇校园猫</h4>
+                    <p>操场旁边草丛里蹲着一只橘猫，懒洋洋地晒太阳——停下来和它对视了整整五分钟</p>
+                    <span class="food-tag">🚶 治愈邂逅</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/walk4/800/600')">
+                <img src="https://picsum.photos/seed/walk4/400/300" alt="散步随拍4" loading="lazy">
+                <div class="food-info">
+                    <h4>🌙 校园夜路</h4>
+                    <p>晚上从机房回宿舍的路上人很少，路灯把树影拉得很长——安静得能听见自己的脚步声</p>
+                    <span class="food-tag">🚶 深夜独行</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/walk5/800/600')">
+                <img src="https://picsum.photos/seed/walk5/400/300" alt="散步随拍5" loading="lazy">
+                <div class="food-info">
+                    <h4>🌸 春日碎碎念</h4>
+                    <p>春天傍晚温度刚刚好，穿着卫衣慢慢走，耳机里放着民谣——这就是幸福的全部定义</p>
+                    <span class="food-tag">🚶 春日限定</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/walk6/800/600')">
+                <img src="https://picsum.photos/seed/walk6/400/300" alt="散步随拍6" loading="lazy">
+                <div class="food-info">
+                    <h4>🍂 踩着落叶走</h4>
+                    <p>秋天故意走那条银杏最多的路，踩着厚厚的落叶沙沙响——成年人最简单的快乐</p>
+                    <span class="food-tag">🚶 秋日治愈</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 板块3：纪录片清单 -->
+        <h3 class="food-section-title" id="doc">🎬 纪录片清单</h3>
+        <p class="section-subtitle">窝在宿舍看世界——纪录片是我了解这个世界最安静的方式</p>
+        <div class="back-link-row" style="margin-bottom:24px;">
+            <a href="hobby-documentaries.html" style="background:var(--accent-orange);">📋 查看完整纪录片清单（豆瓣评分 + 点击展开简介）→</a>
+        </div>
+        <div class="food-grid">
+            <div class="food-card">
+                <img src="https://picsum.photos/seed/doc1/400/300" alt="地球脉动" loading="lazy">
+                <div class="food-info">
+                    <h4>🌍 《地球脉动》第三季</h4>
+                    <p>BBC出品必属精品，每一帧都能截图当壁纸</p>
+                    <span class="food-tag">⭐ 豆瓣 9.7</span>
+                </div>
+            </div>
+            <div class="food-card">
+                <img src="https://picsum.photos/seed/doc3/400/300" alt="河西走廊" loading="lazy">
+                <div class="food-info">
+                    <h4>🐫 《河西走廊》</h4>
+                    <p>雅尼配乐荡气回肠，丝绸之路的壮丽史诗</p>
+                    <span class="food-tag">⭐ 豆瓣 9.7</span>
+                </div>
+            </div>
+            <div class="food-card">
+                <img src="https://picsum.photos/seed/doc6/400/300" alt="人生果实" loading="lazy">
+                <div class="food-info">
+                    <h4>🍊 《人生果实》</h4>
+                    <p>日本老夫妇的田园日常——缓慢而坚定地生活</p>
+                    <span class="food-tag">⭐ 豆瓣 9.5</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 板块4：摄影日常 -->
+        <h3 class="food-section-title" id="photo">📷 摄影日常</h3>
+        <p class="section-subtitle">没有专业设备，一部手机就是记录生活最好的工具</p>
+        <div class="food-grid">
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/photo1/800/600')">
+                <img src="https://picsum.photos/seed/photo1/400/300" alt="手机摄影1" loading="lazy">
+                <div class="food-info">
+                    <h4>🌅 教室窗外的夕阳</h4>
+                    <p>下午最后一节课，阳光把整个教室染成金色——掏出手机抓拍到这张，至今是我最满意的随手拍</p>
+                    <span class="food-tag">📷 iPhone</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/photo2/800/600')">
+                <img src="https://picsum.photos/seed/photo2/400/300" alt="手机摄影2" loading="lazy">
+                <div class="food-info">
+                    <h4>📚 图书馆光影</h4>
+                    <p>书架间透进来的午后阳光，在书脊上画出一道道光斑——这种画面不用修图就很美</p>
+                    <span class="food-tag">📷 iPhone</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/photo3/800/600')">
+                <img src="https://picsum.photos/seed/photo3/400/300" alt="手机摄影3" loading="lazy">
+                <div class="food-info">
+                    <h4>☕ 咖啡馆角落</h4>
+                    <p>周末探店拍下的一杯拿铁，窗边的自然光是最好的滤镜——生活美学就藏在这些细节里</p>
+                    <span class="food-tag">📷 iPhone</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/photo4/800/600')">
+                <img src="https://picsum.photos/seed/photo4/400/300" alt="手机摄影4" loading="lazy">
+                <div class="food-info">
+                    <h4>🌧️ 雨后倒影</h4>
+                    <p>刚下过雨的地面上积了一小滩水，倒映出头顶的梧桐树和蓝天——蹲在地上拍了十分钟</p>
+                    <span class="food-tag">📷 iPhone</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/photo5/800/600')">
+                <img src="https://picsum.photos/seed/photo5/400/300" alt="手机摄影5" loading="lazy">
+                <div class="food-info">
+                    <h4>🐦 听心湖的白鹭</h4>
+                    <p>等了半天才抓拍到它起飞的瞬间——虽然画质不如单反，但这份等待本身就很快乐</p>
+                    <span class="food-tag">📷 iPhone</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/photo6/800/600')">
+                <img src="https://picsum.photos/seed/photo6/400/300" alt="手机摄影6" loading="lazy">
+                <div class="food-info">
+                    <h4>🌙 宿舍窗外的月亮</h4>
+                    <p>深夜写完代码抬头看到一轮圆月挂在窗外，拿起手机随手拍——不完美却最真实的记录</p>
+                    <span class="food-tag">📷 iPhone</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 独处感悟 -->
+        <div class="knowledge-sections" style="max-width:900px;width:100%;margin-top:40px;">
+            <div class="knowledge-block">
+                <div class="block-icon">💭</div>
+                <h3>关于独处，我想说</h3>
+                <ul>
+                    <li><strong>独处不等于孤独：</strong>一个人听歌、散步、看纪录片的时候，心里反而是最充盈的。独处是一种能力，不是每个人都具备。</li>
+                    <li><strong>音乐是最好的陪伴：</strong>不同心境配不同歌单——开心时听节奏、难过时听民谣、焦虑时听轻音乐，音乐比任何人都懂得我的情绪。</li>
+                    <li><strong>走路是最简单的冥想：</strong>不需要目的地，不需要配速，只需要一双舒服的鞋子和一段属于自己的时间。走着走着，很多纠结的事情就想通了。</li>
+                    <li><strong>摄影让我学会观察：</strong>开始用手机随手拍之后，发现生活中的美比想象中多得多——我只是以前没有停下来看过。</li>
+                    <li><strong>纪录片是精神的远行：</strong>在宿舍就能看到地球另一端的风景、了解不同文化的人生百态——这是最低成本的"见世面"方式。</li>
+                </ul>
+                <div class="highlight-box">
+                    💬 <strong>写给同样喜欢独处的你：</strong>在这个人人都急着社交的时代，能够安静地和自己相处是一种难得的品质。独处的时光不会辜负你——你听的每一首歌、走过的每一步路、看过的每一部纪录片、拍下的每一张照片，都在悄悄塑造一个更丰盈、更笃定的自己。
+                </div>
+            </div>
+        </div>
+
+        <div class="back-link-row">
+            <a href="hobbies.html">← 返回兴趣爱好</a>
+        </div>
+    </section>
+
+    <!-- ===== 底部QQ音乐播放器 ===== -->
+    <div class="music-player-bar" id="musicPlayer">
+        <div class="player-header">
+            <span class="now-playing">
+                <span class="playing-dot"></span>
+                <span id="currentSong">未选择歌曲</span>
+            </span>
+            <button class="close-player" id="closePlayer" title="关闭播放器">✕</button>
+        </div>
+        <iframe id="musicIframe" allow="autoplay; encrypted-media"></iframe>
+    </div>
+
+    <footer class="footer">
+        <p class="copyright">©2026 段祥铝 个人生活记录网站</p>
+        <p class="info">学号：23110941054 | 数据科学与大数据技术专业</p>
+        <p class="tech">网站技术：HTML + CSS + 原生 JavaScript</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 60) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+            if (window.scrollY > 500) backToTop.classList.add('visible');
+            else backToTop.classList.remove('visible');
+        });
+        backToTop.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        const overlay = document.getElementById('overlay');
+        hamburger.addEventListener('click', function() {
+            hamburger.classList.toggle('active'); navLinks.classList.toggle('active'); overlay.classList.toggle('active');
+            document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
+        });
+        overlay.addEventListener('click', function() {
+            hamburger.classList.remove('active'); navLinks.classList.remove('active'); overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+        function closeMenu() {
+            hamburger.classList.remove('active'); navLinks.classList.remove('active'); overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        // ===== QQ音乐播放器交互 =====
+        const musicPlayer = document.getElementById('musicPlayer');
+        const musicIframe = document.getElementById('musicIframe');
+        const currentSongLabel = document.getElementById('currentSong');
+        const closePlayerBtn = document.getElementById('closePlayer');
+        let activePlayBtn = null;
+
+        function playMusic(btn) {
+            const song = btn.getAttribute('data-song');
+            const artist = btn.getAttribute('data-artist');
+            const musicUrl = btn.getAttribute('data-music-url');
+
+            // 更新播放器
+            musicIframe.src = musicUrl;
+            currentSongLabel.textContent = song + ' - ' + artist;
+            musicPlayer.classList.add('active');
+
+            // 更新按钮状态
+            if (activePlayBtn && activePlayBtn !== btn) {
+                activePlayBtn.textContent = '▶ 播放';
+                activePlayBtn.classList.remove('playing');
+            }
+            btn.textContent = '⏸ 播放中';
+            btn.classList.add('playing');
+            activePlayBtn = btn;
+
+            // 滚动到播放器
+            musicPlayer.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        closePlayerBtn.addEventListener('click', function() {
+            musicPlayer.classList.remove('active');
+            musicIframe.src = '';
+            currentSongLabel.textContent = '未选择歌曲';
+            if (activePlayBtn) {
+                activePlayBtn.textContent = '▶ 播放';
+                activePlayBtn.classList.remove('playing');
+                activePlayBtn = null;
+            }
+        });
+
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightboxImg');
+        const lightboxClose = document.getElementById('lightboxClose');
+        function openLightbox(src) {
+            lightboxImg.src = src;
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        lightboxClose.addEventListener('click', function() {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+        lightbox.addEventListener('click', function(e) {
+            if (e.target === lightbox) {
+                lightbox.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        });
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+                lightbox.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        });
+    </script>
+
+</body>
+</html>

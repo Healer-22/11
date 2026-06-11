@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>纪录片清单 - 铝的生活碎记</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="overlay" id="overlay"></div>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">铝的生活碎记</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="about.html">关于我</a></li>
+            <li><a href="campus.html">校园日常</a></li>
+            <li><a href="hobbies.html">兴趣爱好</a></li>
+            <li><a href="essays.html">生活随笔</a></li>
+            <li><a href="contact.html">留言联系</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="菜单">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <a href="index.html" class="home-btn-top" title="返回首页">🏠 返回首页</a>
+
+    <!-- ===== 纪录片详情模态框 ===== -->
+    <div class="doc-modal-overlay" id="docModal">
+        <div class="doc-modal">
+            <img class="modal-cover" src="" alt="纪录片封面" id="modalCover">
+            <div class="modal-body">
+                <div class="modal-header">
+                    <h3 id="modalTitle"></h3>
+                    <button class="modal-close" id="modalClose">✕</button>
+                </div>
+                <div class="modal-meta">
+                    <span class="meta-item">📅 <span id="modalYear"></span></span>
+                    <span class="meta-item">🎬 <span id="modalType"></span></span>
+                    <span class="meta-item" id="modalRatingBadge"></span>
+                </div>
+                <p class="modal-intro" id="modalIntro"></p>
+                <div class="modal-actions">
+                    <a class="btn-douban" id="modalDouban" href="#" target="_blank">📋 查看豆瓣详情</a>
+                    <span style="font-size:0.8rem;color:#aaa;display:flex;align-items:center;">点击空白处或 ✕ 关闭</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 主内容 -->
+    <section class="section food" id="documentaries">
+        <div class="breadcrumb">
+            <a href="index.html">首页</a><span>›</span><a href="hobbies.html">兴趣爱好</a><span>›</span><a href="hobby-leisure.html">休闲爱好</a><span>›</span>纪录片清单
+        </div>
+
+        <!-- 头部横幅 -->
+        <div class="food-banner">
+            <img src="https://picsum.photos/seed/doc-banner/1000/430" alt="投影仪胶片氛围" loading="lazy">
+            <div class="banner-overlay">
+                <h2>🎬 窝在宿舍看世界</h2>
+                <p>豆瓣高分纪录片 · 点击卡片查看简介</p>
+            </div>
+        </div>
+
+        <!-- 分类导航 -->
+        <div class="food-cat-nav">
+            <a href="#topboard">🏆 豆瓣TOP榜</a>
+            <a href="#watched">✅ 我的已看清单</a>
+        </div>
+
+        <!-- ===== 一、豆瓣评分TOP榜 ===== -->
+        <h3 class="food-section-title" id="topboard">🏆 豆瓣高分推荐</h3>
+        <p class="section-subtitle">精选12部豆瓣高分纪录片 · 点击卡片查看详细介绍</p>
+
+        <div class="food-grid" id="docGrid">
+            <!-- 1. 地球脉动 -->
+            <div class="doc-card-enhanced"
+                 data-title="地球脉动 第三季"
+                 data-rating="9.7"
+                 data-year="2023"
+                 data-type="自然纪录片"
+                 data-cover="https://picsum.photos/seed/doccover1/600/800"
+                 data-intro="BBC自然纪录片之王重磅回归！历时5年、走遍43个国家拍摄完成。从深海到沙漠、从极地到雨林，用8K超高清镜头捕捉地球上最震撼的生命故事。大卫·爱登堡爵士以97岁高龄继续担任解说，他用一生讲述地球的故事。每一帧都是壁纸级别的画面，每一集都让人惊叹生命的奇迹与脆弱。"
+                 data-douban="https://movie.douban.com/subject/36360784/">
+                <img src="https://picsum.photos/seed/doccover1/400/533" alt="地球脉动" loading="lazy">
+                <div class="doc-info">
+                    <h4>🌍 地球脉动 第三季</h4>
+                    <div class="doc-meta">
+                        <span>2023 · 自然</span>
+                        <span class="doc-rating top">9.7</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. 河西走廊 -->
+            <div class="doc-card-enhanced"
+                 data-title="河西走廊"
+                 data-rating="9.7"
+                 data-year="2015"
+                 data-type="历史纪录片"
+                 data-cover="https://picsum.photos/seed/doccover2/600/800"
+                 data-intro="中国央视与甘肃省委宣传部联合出品，以丝绸之路的黄金段——河西走廊为讲述对象。从政治、军事、经济、文化、宗教等多角度呈现了这条通道在中国历史中的独特地位。雅尼创作的主题曲《河西走廊之梦》荡气回肠，配合壮丽的西部风光航拍，让人热泪盈眶。全片没有一句多余的台词，每一帧都值得收藏。"
+                 data-douban="https://movie.douban.com/subject/26327766/">
+                <img src="https://picsum.photos/seed/doccover2/400/533" alt="河西走廊" loading="lazy">
+                <div class="doc-info">
+                    <h4>🐫 河西走廊</h4>
+                    <div class="doc-meta">
+                        <span>2015 · 历史</span>
+                        <span class="doc-rating top">9.7</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. 人生七年 -->
+            <div class="doc-card-enhanced"
+                 data-title="人生七年"
+                 data-rating="9.6"
+                 data-year="1964-2019"
+                 data-type="社会纪录片"
+                 data-cover="https://picsum.photos/seed/doccover3/600/800"
+                 data-intro="BBC持续半个多世纪的纪录片巨制。从1964年开始，导演迈克尔·艾普特每隔7年采访14位来自不同阶层的英国7岁孩子，记录他们的人生轨迹直至63岁。这不仅是14个人的生命史，更是一部英国的阶级、教育与社会变迁史。看完你会明白：出身决定起点，但选择塑造人生。"
+                 data-douban="https://movie.douban.com/subject/1293667/">
+                <img src="https://picsum.photos/seed/doccover3/400/533" alt="人生七年" loading="lazy">
+                <div class="doc-info">
+                    <h4>👶 人生七年</h4>
+                    <div class="doc-meta">
+                        <span>1964-2019 · 社会</span>
+                        <span class="doc-rating top">9.6</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. 舌尖上的中国 -->
+            <div class="doc-card-enhanced"
+                 data-title="舌尖上的中国 第一季"
+                 data-rating="9.4"
+                 data-year="2012"
+                 data-type="美食纪录片"
+                 data-cover="https://picsum.photos/seed/doccover4/600/800"
+                 data-intro="中国美食纪录片的开山之作和绝对标杆。陈晓卿导演以食物为切入点，讲述中国人舌尖上的故乡记忆和人生百态。从云南的菌子到东北的酸菜，从西北的面食到东南的海鲜——每一道菜背后都是一个人、一个家、一方水土的故事。千万不要在饿的时候看。"
+                 data-douban="https://movie.douban.com/subject/10742716/">
+                <img src="https://picsum.photos/seed/doccover4/400/533" alt="舌尖上的中国" loading="lazy">
+                <div class="doc-info">
+                    <h4>🍜 舌尖上的中国</h4>
+                    <div class="doc-meta">
+                        <span>2012 · 美食</span>
+                        <span class="doc-rating high">9.4</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. 蓝色星球 -->
+            <div class="doc-card-enhanced"
+                 data-title="蓝色星球2"
+                 data-rating="9.8"
+                 data-year="2017"
+                 data-type="自然纪录片"
+                 data-cover="https://picsum.photos/seed/doccover5/600/800"
+                 data-intro="BBC继《地球脉动》之后又一封神之作，专注海洋世界。历时4年、125次远征、6000小时水下拍摄。从珊瑚礁的绚丽到深海的神秘，从海豚的智慧到鲸鱼的壮美——这部纪录片将带你潜入一个人类几乎未曾见过的世界。配乐由汉斯·季默操刀，视听双重震撼。"
+                 data-douban="https://movie.douban.com/subject/26979545/">
+                <img src="https://picsum.photos/seed/doccover5/400/533" alt="蓝色星球" loading="lazy">
+                <div class="doc-info">
+                    <h4>🐋 蓝色星球2</h4>
+                    <div class="doc-meta">
+                        <span>2017 · 自然</span>
+                        <span class="doc-rating top">9.8</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. 我在故宫修文物 -->
+            <div class="doc-card-enhanced"
+                 data-title="我在故宫修文物"
+                 data-rating="9.4"
+                 data-year="2016"
+                 data-type="人文纪录片"
+                 data-cover="https://picsum.photos/seed/doccover6/600/800"
+                 data-intro="央视出品的现象级纪录片，聚焦故宫文物修复师这个神秘职业。一群身怀绝技的匠人，用一生的时间修复一件件国宝级文物。他们不急不躁、精益求精的工作状态，在快节奏的时代里显得尤为珍贵。看完你会明白什么叫'择一事，终一生'。王津师傅圈粉无数，被称为'故宫郑少秋'。"
+                 data-douban="https://movie.douban.com/subject/26703457/">
+                <img src="https://picsum.photos/seed/doccover6/400/533" alt="我在故宫修文物" loading="lazy">
+                <div class="doc-info">
+                    <h4>🏛️ 我在故宫修文物</h4>
+                    <div class="doc-meta">
+                        <span>2016 · 人文</span>
+                        <span class="doc-rating high">9.4</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. 监视资本主义 -->
+            <div class="doc-card-enhanced"
+                 data-title="监视资本主义：智能陷阱"
+                 data-rating="8.7"
+                 data-year="2020"
+                 data-type="科技纪录片"
+                 data-cover="https://picsum.photos/seed/doccover7/600/800"
+                 data-intro="Netflix原创纪录片，由前Google、Facebook、Twitter等科技公司的核心员工现身说法，揭示社交媒体和推荐算法如何操控用户行为。作为大数据专业学生，这部纪录片会给你带来强烈的专业共鸣：你掌握的技术到底是在服务人，还是在操纵人？每一个未来从业者都值得深思的问题。"
+                 data-douban="https://movie.douban.com/subject/35182391/">
+                <img src="https://picsum.photos/seed/doccover7/400/533" alt="监视资本主义" loading="lazy">
+                <div class="doc-info">
+                    <h4>💻 智能陷阱</h4>
+                    <div class="doc-meta">
+                        <span>2020 · 科技</span>
+                        <span class="doc-rating good">8.7</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8. 人生果实 -->
+            <div class="doc-card-enhanced"
+                 data-title="人生果实"
+                 data-rating="9.5"
+                 data-year="2017"
+                 data-type="生活纪录片"
+                 data-cover="https://picsum.photos/seed/doccover8/600/800"
+                 data-intro="日本导演伏原健之拍摄，记录建筑师津端修一与妻子英子的田园日常。90岁的修一和87岁的英子住在自己设计建造的木屋里，种着70种蔬菜和50种果树。风吹枯叶落，落叶生肥土，肥土丰香果——孜孜不倦，不紧不慢。看完你会发现，最好的生活其实很简单：和爱的人一起慢慢变老，吃自己种的果实。"
+                 data-douban="https://movie.douban.com/subject/27063996/">
+                <img src="https://picsum.photos/seed/doccover8/400/533" alt="人生果实" loading="lazy">
+                <div class="doc-info">
+                    <h4>🍊 人生果实</h4>
+                    <div class="doc-meta">
+                        <span>2017 · 生活</span>
+                        <span class="doc-rating top">9.5</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 9. 航拍中国 -->
+            <div class="doc-card-enhanced"
+                 data-title="航拍中国 第一季"
+                 data-rating="9.1"
+                 data-year="2017"
+                 data-type="自然/人文"
+                 data-cover="https://picsum.photos/seed/doccover9/600/800"
+                 data-intro="中国有史以来规模最大的航拍纪录片，以空中视角俯瞰大美中国。第一季涵盖新疆、海南、黑龙江、陕西、江西、上海6个地区，每一集都是视觉盛宴。上帝视角下的中国大地，让人一次次惊叹：原来我们生活的这片土地如此壮丽！看完会想立刻买机票去旅行。"
+                 data-douban="https://movie.douban.com/subject/26942513/">
+                <img src="https://picsum.photos/seed/doccover9/400/533" alt="航拍中国" loading="lazy">
+                <div class="doc-info">
+                    <h4>✈️ 航拍中国</h4>
+                    <div class="doc-meta">
+                        <span>2017 · 自然/人文</span>
+                        <span class="doc-rating high">9.1</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 10. 三十二 -->
+            <div class="doc-card-enhanced"
+                 data-title="三十二"
+                 data-rating="9.5"
+                 data-year="2014"
+                 data-type="历史纪录片"
+                 data-cover="https://picsum.photos/seed/doccover10/600/800"
+                 data-intro="郭柯导演作品，片名取自2014年时中国仅存的32位公开身份的'慰安妇'幸存者。影片记录了广西老人韦绍兰的日常生活——她没有沉溺于仇恨，而是用一句'这世界真好，吃野东西也要留出命来看'感动了所有人。43分钟的短片，却有着让人久久无法释怀的力量。"
+                 data-douban="https://movie.douban.com/subject/25804988/">
+                <img src="https://picsum.photos/seed/doccover10/400/533" alt="三十二" loading="lazy">
+                <div class="doc-info">
+                    <h4>🕊️ 三十二</h4>
+                    <div class="doc-meta">
+                        <span>2014 · 历史</span>
+                        <span class="doc-rating top">9.5</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 11. 天地玄黄 -->
+            <div class="doc-card-enhanced"
+                 data-title="天地玄黄"
+                 data-rating="9.1"
+                 data-year="1992"
+                 data-type="人文纪录片"
+                 data-cover="https://picsum.photos/seed/doccover11/600/800"
+                 data-intro="全片没有一句台词、没有旁白、没有字幕，仅凭画面和音乐讲述人类与自然、信仰与文明的故事。拍摄历时14个月，走遍24个国家，被称为'纪录片界的交响诗'。每看一遍都会有不同的感受——有人看到的是信仰的力量，有人看到的是文明的冲突，有人看到的只是美到极致的画面本身。"
+                 data-douban="https://movie.douban.com/subject/1303264/">
+                <img src="https://picsum.photos/seed/doccover11/400/533" alt="天地玄黄" loading="lazy">
+                <div class="doc-info">
+                    <h4>🌏 天地玄黄</h4>
+                    <div class="doc-meta">
+                        <span>1992 · 人文</span>
+                        <span class="doc-rating high">9.1</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 12. 徒手攀岩 -->
+            <div class="doc-card-enhanced"
+                 data-title="徒手攀岩"
+                 data-rating="8.9"
+                 data-year="2018"
+                 data-type="户外/冒险"
+                 data-cover="https://picsum.photos/seed/doccover12/600/800"
+                 data-intro="第91届奥斯卡最佳纪录长片，记录攀岩家亚历克斯·霍诺德徒手攀登酋长岩的全过程。无绳索、无保护，914米垂直绝壁——任何微小失误都意味着死亡。这部纪录片会让你手心冒汗、心跳加速，也会让你重新思考：什么是真正的热爱？一个人能为梦想付出到什么程度？"
+                 data-douban="https://movie.douban.com/subject/30167509/">
+                <img src="https://picsum.photos/seed/doccover12/400/533" alt="徒手攀岩" loading="lazy">
+                <div class="doc-info">
+                    <h4>🧗 徒手攀岩</h4>
+                    <div class="doc-meta">
+                        <span>2018 · 户外/冒险</span>
+                        <span class="doc-rating good">8.9</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== 二、我的已看清单 ===== -->
+        <h3 class="food-section-title" id="watched">✅ 我的已看清单</h3>
+        <p class="section-subtitle">已看完的纪录片记录——持续更新中</p>
+
+        <div class="watched-list">
+            <div class="watched-item">
+                <div class="wl-num">1</div>
+                <div class="wl-info">
+                    <h5>🌍 地球脉动 第三季</h5>
+                    <span>2026年3月看完 · 每一帧都值得截图</span>
+                </div>
+                <div class="wl-stars">★★★★★</div>
+            </div>
+            <div class="watched-item">
+                <div class="wl-num">2</div>
+                <div class="wl-info">
+                    <h5>🐫 河西走廊</h5>
+                    <span>2026年2月看完 · 被雅尼的配乐震撼到起鸡皮疙瘩</span>
+                </div>
+                <div class="wl-stars">★★★★★</div>
+            </div>
+            <div class="watched-item">
+                <div class="wl-num">3</div>
+                <div class="wl-info">
+                    <h5>🍜 舌尖上的中国 第一季</h5>
+                    <span>2025年11月看完 · 看完立刻去食堂加了一份麻辣香锅</span>
+                </div>
+                <div class="wl-stars">★★★★★</div>
+            </div>
+            <div class="watched-item">
+                <div class="wl-num">4</div>
+                <div class="wl-info">
+                    <h5>🏛️ 我在故宫修文物</h5>
+                    <span>2025年10月看完 · 王津师傅是我的新偶像</span>
+                </div>
+                <div class="wl-stars">★★★★★</div>
+            </div>
+            <div class="watched-item">
+                <div class="wl-num">5</div>
+                <div class="wl-info">
+                    <h5>💻 监视资本主义：智能陷阱</h5>
+                    <span>2025年9月看完 · 作为大数据专业学生感触极深</span>
+                </div>
+                <div class="wl-stars">★★★★☆</div>
+            </div>
+            <div class="watched-item">
+                <div class="wl-num">6</div>
+                <div class="wl-info">
+                    <h5>🍊 人生果实</h5>
+                    <span>2025年6月看完 · 哭了三次，室友以为我失恋了</span>
+                </div>
+                <div class="wl-stars">★★★★★</div>
+            </div>
+            <div class="watched-item">
+                <div class="wl-num">7</div>
+                <div class="wl-info">
+                    <h5>✈️ 航拍中国 第一季</h5>
+                    <span>2025年5月看完 · 看完想立刻买机票环游中国</span>
+                </div>
+                <div class="wl-stars">★★★★☆</div>
+            </div>
+            <div class="watched-item">
+                <div class="wl-num">8</div>
+                <div class="wl-info">
+                    <h5>🕊️ 三十二</h5>
+                    <span>2025年4月看完 · 43分钟的片子，一整周没缓过来</span>
+                </div>
+                <div class="wl-stars">★★★★★</div>
+            </div>
+        </div>
+
+        <!-- 返回 -->
+        <div class="back-link-row">
+            <a href="hobby-leisure.html">← 返回休闲爱好</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p class="copyright">©2026 段祥铝 个人生活记录网站</p>
+        <p class="info">学号：23110941054 | 数据科学与大数据技术专业</p>
+        <p class="tech">网站技术：HTML + CSS + 原生 JavaScript</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+
+    <script>
+        // 导航栏滚动
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 60) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+            if (window.scrollY > 500) backToTop.classList.add('visible');
+            else backToTop.classList.remove('visible');
+        });
+        backToTop.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+        // 汉堡菜单
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        const overlay = document.getElementById('overlay');
+        hamburger.addEventListener('click', function() {
+            hamburger.classList.toggle('active'); navLinks.classList.toggle('active'); overlay.classList.toggle('active');
+            document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
+        });
+        overlay.addEventListener('click', function() {
+            hamburger.classList.remove('active'); navLinks.classList.remove('active'); overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+        function closeMenu() {
+            hamburger.classList.remove('active'); navLinks.classList.remove('active'); overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        // ===== 纪录片模态框交互 =====
+        const docCards = document.querySelectorAll('.doc-card-enhanced');
+        const docModal = document.getElementById('docModal');
+        const modalClose = document.getElementById('modalClose');
+        const modalCover = document.getElementById('modalCover');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalYear = document.getElementById('modalYear');
+        const modalType = document.getElementById('modalType');
+        const modalRatingBadge = document.getElementById('modalRatingBadge');
+        const modalIntro = document.getElementById('modalIntro');
+        const modalDouban = document.getElementById('modalDouban');
+
+        docCards.forEach(card => {
+            card.addEventListener('click', () => {
+                modalCover.src = card.getAttribute('data-cover');
+                modalTitle.textContent = card.getAttribute('data-title');
+                modalYear.textContent = card.getAttribute('data-year');
+                modalType.textContent = card.getAttribute('data-type');
+                modalIntro.textContent = card.getAttribute('data-intro');
+                modalDouban.href = card.getAttribute('data-douban');
+
+                const rating = card.getAttribute('data-rating');
+                let ratingClass = 'doc-rating high';
+                if (parseFloat(rating) >= 9.5) ratingClass = 'doc-rating top';
+                else if (parseFloat(rating) < 9.0) ratingClass = 'doc-rating good';
+                modalRatingBadge.innerHTML = '<span class="' + ratingClass + '">⭐ ' + rating + '</span>';
+
+                docModal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        modalClose.addEventListener('click', closeDocModal);
+        docModal.addEventListener('click', function(e) {
+            if (e.target === docModal) closeDocModal();
+        });
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && docModal.classList.contains('active')) closeDocModal();
+        });
+
+        function closeDocModal() {
+            docModal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+    </script>
+
+</body>
+</html>

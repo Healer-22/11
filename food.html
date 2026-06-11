@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>三餐日常 - 铝的生活碎记</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="overlay" id="overlay"></div>
+
+    <!-- 顶部导航栏 -->
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">铝的生活碎记</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="about.html">关于我</a></li>
+            <li><a href="campus.html">校园日常</a></li>
+            <li><a href="hobbies.html">兴趣爱好</a></li>
+            <li><a href="essays.html">生活随笔</a></li>
+            <li><a href="contact.html">留言联系</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="菜单">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- 返回首页按钮（右上角） -->
+    <a href="index.html" class="home-btn-top" title="返回首页">🏠 返回首页</a>
+
+    <!-- ===== 灯箱 ===== -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">✕</button>
+        <img src="" alt="美食大图" id="lightboxImg">
+    </div>
+
+    <!-- 主内容 -->
+    <section class="section food" id="food">
+        <!-- 面包屑导航 -->
+        <div class="breadcrumb">
+            <a href="index.html">首页</a><span>›</span><a href="campus.html">校园日常</a><span>›</span>三餐日常
+        </div>
+
+        <!-- ===== 一、头部横幅 ===== -->
+        <div class="food-banner">
+            <img src="https://picsum.photos/seed/food-banner/1000/430" alt="美食氛围" loading="lazy">
+            <div class="banner-overlay">
+                <h2>🍜 我的干饭日常</h2>
+                <p>好好吃饭，是对生活最大的尊重</p>
+            </div>
+        </div>
+
+        <!-- 分类锚点导航 -->
+        <div class="food-cat-nav">
+            <a href="#canteen">🏫 食堂宝藏</a>
+            <a href="#dorm">🍲 宿舍小煮</a>
+            <a href="#outside">🛵 校外美食</a>
+            <a href="#gallery">📸 美食相册</a>
+        </div>
+
+        <!-- ===== 二、分类展示区 ===== -->
+
+        <!-- 板块1：食堂宝藏 -->
+        <h3 class="food-section-title" id="canteen">🏫 食堂宝藏</h3>
+        <div class="food-grid">
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/canteen1/800/600')">
+                <img src="https://picsum.photos/seed/canteen1/400/300" alt="麻辣香锅" loading="lazy">
+                <div class="food-info">
+                    <h4>🔥 麻辣香锅</h4>
+                    <p>润泽食堂二楼·自选菜品现炒，秘制酱料超下饭</p>
+                    <span class="food-tag">⭐ 每周必吃</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/canteen2/800/600')">
+                <img src="https://picsum.photos/seed/canteen2/400/300" alt="过桥米线" loading="lazy">
+                <div class="food-info">
+                    <h4>🍜 过桥米线</h4>
+                    <p>一楼·云南正宗，滚烫鸡汤现烫配料，鲜掉眉毛</p>
+                    <span class="food-tag">⭐ 招牌推荐</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/canteen3/800/600')">
+                <img src="https://picsum.photos/seed/canteen3/400/300" alt="黄焖鸡米饭" loading="lazy">
+                <div class="food-info">
+                    <h4>🍗 黄焖鸡米饭</h4>
+                    <p>一楼·鸡肉嫩滑酱汁浓郁，加一份金针菇是灵魂吃法</p>
+                    <span class="food-tag">⭐ 回头率TOP</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/canteen4/800/600')">
+                <img src="https://picsum.photos/seed/canteen4/400/300" alt="自选快餐" loading="lazy">
+                <div class="food-info">
+                    <h4>🍱 自选快餐</h4>
+                    <p>一楼·两荤一素12元，经济实惠，赶课时首选</p>
+                    <span class="food-tag">⭐ 性价比王</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/canteen5/800/600')">
+                <img src="https://picsum.photos/seed/canteen5/400/300" alt="石锅拌饭" loading="lazy">
+                <div class="food-info">
+                    <h4>🥘 石锅拌饭</h4>
+                    <p>三楼·滋滋作响的石锅，锅底锅巴是隐藏彩蛋</p>
+                    <span class="food-tag">⭐ 冬季暖选</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/canteen6/800/600')">
+                <img src="https://picsum.photos/seed/canteen6/400/300" alt="奶茶窗口" loading="lazy">
+                <div class="food-info">
+                    <h4>🧋 校园奶茶</h4>
+                    <p>一楼侧门·课间续命站，四季春茶+椰果是经典搭配</p>
+                    <span class="food-tag">⭐ 快乐源泉</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 板块2：宿舍小煮 -->
+        <h3 class="food-section-title" id="dorm">🍲 宿舍小煮</h3>
+        <div class="food-grid">
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/dormfood1/800/600')">
+                <img src="https://picsum.photos/seed/dormfood1/400/300" alt="深夜泡面" loading="lazy">
+                <div class="food-info">
+                    <h4>🍜 深夜泡面</h4>
+                    <p>考试周标配·加一个溏心蛋+火腿肠，深夜续命神器</p>
+                    <span class="food-tag">⭐ 熬夜伴侣</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/dormfood2/800/600')">
+                <img src="https://picsum.photos/seed/dormfood2/400/300" alt="螺蛳粉" loading="lazy">
+                <div class="food-info">
+                    <h4>🍲 螺蛳粉</h4>
+                    <p>袋装自煮版·加酸笋腐竹花生，整层楼都知道你在吃</p>
+                    <span class="food-tag">⭐ 臭味相投</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/dormfood3/800/600')">
+                <img src="https://picsum.photos/seed/dormfood3/400/300" alt="速食合集" loading="lazy">
+                <div class="food-info">
+                    <h4>🥟 速食合集</h4>
+                    <p>速冻水饺、自热火锅、酸辣粉——宿舍囤货必备清单</p>
+                    <span class="food-tag">⭐ 懒人福音</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 板块3：校外美食 -->
+        <h3 class="food-section-title" id="outside">🛵 校外美食</h3>
+        <div class="food-grid">
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/outfood1/800/600')">
+                <img src="https://picsum.photos/seed/outfood1/400/300" alt="烧烤" loading="lazy">
+                <div class="food-info">
+                    <h4>🍢 大学城烧烤</h4>
+                    <p>北门小吃街·人均30吃到撑，社团聚餐根据地</p>
+                    <span class="food-tag">⭐ 聚会首选</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/outfood2/800/600')">
+                <img src="https://picsum.photos/seed/outfood2/400/300" alt="火锅" loading="lazy">
+                <div class="food-info">
+                    <h4>🫕 酸汤猪脚火锅</h4>
+                    <p>南门·云南特色火锅，酸汤开胃、猪脚软糯</p>
+                    <span class="food-tag">⭐ 聚餐王牌</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/outfood3/800/600')">
+                <img src="https://picsum.photos/seed/outfood3/400/300" alt="小吃合集" loading="lazy">
+                <div class="food-info">
+                    <h4>🧇 路边小吃</h4>
+                    <p>烤饵块、炸洋芋、烤豆腐——云南街头小吃三件套</p>
+                    <span class="food-tag">⭐ 地道风味</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/outfood4/800/600')">
+                <img src="https://picsum.photos/seed/outfood4/400/300" alt="奶茶探店" loading="lazy">
+                <div class="food-info">
+                    <h4>🥤 奶茶探店</h4>
+                    <p>周边商圈·古茗、茶百道、蜜雪冰城，每周尝新不重样</p>
+                    <span class="food-tag">⭐ 周末仪式</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/outfood5/800/600')">
+                <img src="https://picsum.photos/seed/outfood5/400/300" alt="早餐摊" loading="lazy">
+                <div class="food-info">
+                    <h4>🥟 校门早餐</h4>
+                    <p>北门早市·豆浆油条、烧饵块、糯米饭团，早起才有</p>
+                    <span class="food-tag">⭐ 早起动力</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/outfood6/800/600')">
+                <img src="https://picsum.photos/seed/outfood6/400/300" alt="水果摊" loading="lazy">
+                <div class="food-info">
+                    <h4>🍉 水果自由</h4>
+                    <p>校门口·云南水果便宜又甜，草莓季10元一筐吃到爽</p>
+                    <span class="food-tag">⭐ 季节限定</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== 三、美食相册墙（瀑布流） ===== -->
+        <h3 class="food-section-title" id="gallery">📸 美食相册墙</h3>
+        <p class="section-subtitle">记录那些被美食治愈的日常瞬间（点击图片可放大查看）</p>
+
+        <div class="masonry-wall">
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/foodg1/600/800')">
+                <img src="https://picsum.photos/seed/foodg1/400/500" alt="随手拍美食1" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/foodg2/600/600')">
+                <img src="https://picsum.photos/seed/foodg2/400/400" alt="随手拍美食2" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/foodg3/600/800')">
+                <img src="https://picsum.photos/seed/foodg3/400/550" alt="随手拍美食3" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/foodg4/600/500')">
+                <img src="https://picsum.photos/seed/foodg4/400/350" alt="随手拍美食4" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/foodg5/600/750')">
+                <img src="https://picsum.photos/seed/foodg5/400/520" alt="随手拍美食5" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/foodg6/600/600')">
+                <img src="https://picsum.photos/seed/foodg6/400/420" alt="随手拍美食6" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/foodg7/600/650')">
+                <img src="https://picsum.photos/seed/foodg7/400/480" alt="随手拍美食7" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/foodg8/600/500')">
+                <img src="https://picsum.photos/seed/foodg8/400/340" alt="随手拍美食8" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/foodg9/600/850')">
+                <img src="https://picsum.photos/seed/foodg9/400/580" alt="随手拍美食9" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/foodg10/600/550')">
+                <img src="https://picsum.photos/seed/foodg10/400/380" alt="随手拍美食10" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/foodg11/600/700')">
+                <img src="https://picsum.photos/seed/foodg11/400/500" alt="随手拍美食11" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/foodg12/600/600')">
+                <img src="https://picsum.photos/seed/foodg12/400/400" alt="随手拍美食12" loading="lazy">
+            </div>
+        </div>
+
+        <!-- 返回校园日常 -->
+        <div class="back-link-row">
+            <a href="campus.html">← 返回校园日常</a>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p class="copyright">©2026 段祥铝 个人生活记录网站</p>
+        <p class="info">学号：23110941054 | 数据科学与大数据技术专业</p>
+        <p class="tech">网站技术：HTML + CSS + 原生 JavaScript</p>
+    </footer>
+
+    <!-- 回到顶部按钮 -->
+    <button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+
+    <script>
+        // 导航栏滚动变色
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 60) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+            if (window.scrollY > 500) backToTop.classList.add('visible');
+            else backToTop.classList.remove('visible');
+        });
+        backToTop.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+        // 手机端汉堡菜单
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        const overlay = document.getElementById('overlay');
+        hamburger.addEventListener('click', function() {
+            hamburger.classList.toggle('active'); navLinks.classList.toggle('active'); overlay.classList.toggle('active');
+            document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
+        });
+        overlay.addEventListener('click', function() {
+            hamburger.classList.remove('active'); navLinks.classList.remove('active'); overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+        function closeMenu() {
+            hamburger.classList.remove('active'); navLinks.classList.remove('active'); overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        // 图片灯箱
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightboxImg');
+        const lightboxClose = document.getElementById('lightboxClose');
+
+        function openLightbox(src) {
+            lightboxImg.src = src;
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        lightboxClose.addEventListener('click', function() {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+
+        lightbox.addEventListener('click', function(e) {
+            if (e.target === lightbox) {
+                lightbox.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        });
+
+        // ESC 关闭灯箱
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+                lightbox.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        });
+    </script>
+
+</body>
+</html>

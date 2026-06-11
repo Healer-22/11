@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日常碎碎念 - 铝的生活碎记</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="overlay" id="overlay"></div>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">铝的生活碎记</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">首页</a></li><li><a href="about.html">关于我</a></li>
+            <li><a href="campus.html">校园日常</a></li><li><a href="hobbies.html">兴趣爱好</a></li>
+            <li><a href="essays.html">生活随笔</a></li><li><a href="contact.html">留言联系</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="菜单"><span></span><span></span><span></span></button>
+    </nav>
+
+    <a href="index.html" class="home-btn-top">🏠 返回首页</a>
+
+    <section class="section food" id="daily">
+        <div class="breadcrumb">
+            <a href="index.html">首页</a><span>›</span><a href="essays.html">生活随笔</a><span>›</span>日常碎碎念
+        </div>
+
+        <h2 class="section-title">📝 日常碎碎念</h2>
+        <p class="section-subtitle">生活中的小确幸和小烦恼——写下来，每一天都值得被记住</p>
+
+        <div class="essay-list-page">
+
+            <!-- 随笔1 -->
+            <div class="essay-list-item">
+                <p class="essay-date">📅 2026年6月8日 · 周日晴</p>
+                <h4>一个人的周末也很好</h4>
+                <p class="essay-summary">睡到九点自然醒，去食堂慢悠悠地吃了早午饭。下午把桌面重新收拾了一遍，换了新买的格子桌布。晚上窝在椅子上看了一部纪录片，写了三百字的观后感。没有任何社交的一天，却感觉比任何时候都充实——大概这就是内向者最好的充电方式吧。</p>
+                <button class="read-more-btn" onclick="toggleEssay(this)">📖 阅读全文</button>
+                <div class="essay-full-content">
+                    <p>睡到九点自然醒。室友们回家的回家、约会的约会，宿舍里只有我一个人。阳光透过窗帘缝隙洒进来，在地板上画了一道金色的线。</p>
+                    <p>去食堂慢悠悠地吃了早午饭。周末的食堂人不多，我挑了一个靠窗的位置坐下。一碗豆浆、一根油条、一个茶叶蛋——六块钱的早餐，吃得心满意足。</p>
+                    <p>下午把桌面重新收拾了一遍。这学期的笔记堆了厚厚一摞，按科目分类装订好。换了新买的格子桌布，把多肉盆栽挪到显示器左边，台灯调到暖光档——一个小小的改变，整个桌面都变得不一样了。</p>
+                    <p>晚上窝在椅子上看了最近很火的自然纪录片，被深海里的水母美到说不出话。看完之后打开手账本写了三百字的观后感。没有人催我，没有人打扰，只有自己和自己的对话。</p>
+                    <p>睡前看了一眼手机——零条未读消息。换作以前可能会觉得失落，但现在我却觉得很踏实。独处不是孤独，而是自己选择的和自己好好待一会儿。</p>
+                </div>
+            </div>
+
+            <!-- 随笔2 -->
+            <div class="essay-list-item">
+                <p class="essay-date">📅 2026年5月25日 · 周四阴</p>
+                <h4>食堂阿姨多打了一勺肉</h4>
+                <p class="essay-summary">今天在食堂打饭的时候，阿姨抬头看了我一眼说"小伙子你太瘦了"，然后多打了一大勺红烧肉。端着餐盘走回座位的路上，心情莫名其妙变得特别好。陌生人的善意，真的能照亮一整天。</p>
+                <button class="read-more-btn" onclick="toggleEssay(this)">📖 阅读全文</button>
+                <div class="essay-full-content">
+                    <p>下午课排得满，四点半才去食堂。已经过了饭点，窗口前没什么人。</p>
+                    <p>我照例点了一份两荤一素的快餐。打菜的阿姨抬头看了我一眼，手里的勺子在空中停了一下："小伙子你太瘦了，多吃点肉。"说完就往我的餐盘里多打了一大勺红烧肉，酱汁差点溢出来。</p>
+                    <p>我愣了一下，赶紧说谢谢。阿姨已经扭头招呼下一个同学去了。</p>
+                    <p>端着餐盘走回座位的路上，心情莫名其妙变得特别好。那勺多出来的红烧肉，比平时吃的要香很多。不是因为肉本身，是因为那是一种被陌生人关心的感觉。</p>
+                    <p>有时候觉得这个世界很冷漠，但总有一些小小的善意在提醒你——人和人之间，还是有温度的。哪怕只是一勺肉。</p>
+                </div>
+            </div>
+
+            <!-- 随笔3 -->
+            <div class="essay-list-item">
+                <p class="essay-date">📅 2026年5月12日 · 周一晴</p>
+                <h4>机房里的"战友"</h4>
+                <p class="essay-summary">这学期有一个数据库课设项目，连着好几天泡在机房。慢慢地和几个同样"以机房为家"的同学混熟了。我们交换零食、分享debug技巧、吐槽老师布置的作业量——原来一起熬夜写代码，也能写出革命友谊。</p>
+                <button class="read-more-btn" onclick="toggleEssay(this)">📖 阅读全文</button>
+                <div class="essay-full-content">
+                    <p>数据库课设的截止日期越来越近，我已经连续第四天来机房报到了。靠窗那排座位逐渐形成了一种默契——每天早上八点半，差不多固定那几张面孔出现。</p>
+                    <p>坐我旁边的哥们也在做数据库，但他的MySQL版本和我不一样，每次运行都会报一个奇怪的错。我凑过去帮他看了看，是字符集编码的问题。改完之后他感激地从书包里掏出一包辣条递给我——"革命友谊"就这样建立了。</p>
+                    <p>对面那个女生在用Python做数据可视化，把课程成绩画成了雷达图，她说自己Python突出但英语拉胯，那张图一目了然。我们凑过去围观，纷纷夸"你这个好酷"，她不好意思地笑了。</p>
+                    <p>慢慢地，我们这个"机房小分队"形成了一些不成文的规矩：谁先到就帮忙占座，谁去小卖部就帮大家带水，谁先跑通代码就帮其他人debug。还有吐槽老师布置的作业量，是这个群体永恒的话题。</p>
+                    <p>大二的机房时光，以后想起来大概会很怀念吧。不是因为代码多么有意思，而是因为身边有这样一群人，让枯燥的编程变成了值得期待的事。</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="back-link-row"><a href="essays.html">← 返回生活随笔</a></div>
+    </section>
+
+    <footer class="footer">
+        <p class="copyright">©2026 段祥铝 个人生活记录网站</p>
+        <p class="info">学号：23110941054 | 数据科学与大数据技术专业</p>
+        <p class="tech">网站技术：HTML + CSS + 原生 JavaScript</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+
+    <script>
+        const navbar=document.getElementById('navbar'),backToTop=document.getElementById('backToTop');
+        window.addEventListener('scroll',function(){
+            if(window.scrollY>60)navbar.classList.add('scrolled');else navbar.classList.remove('scrolled');
+            if(window.scrollY>500)backToTop.classList.add('visible');else backToTop.classList.remove('visible');
+        });
+        backToTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+        const hamburger=document.getElementById('hamburger'),navLinks=document.getElementById('navLinks'),overlay=document.getElementById('overlay');
+        hamburger.addEventListener('click',function(){
+            hamburger.classList.toggle('active');navLinks.classList.toggle('active');overlay.classList.toggle('active');
+            document.body.style.overflow=navLinks.classList.contains('active')?'hidden':'';
+        });
+        overlay.addEventListener('click',function(){
+            hamburger.classList.remove('active');navLinks.classList.remove('active');overlay.classList.remove('active');
+            document.body.style.overflow='';
+        });
+        function closeMenu(){hamburger.classList.remove('active');navLinks.classList.remove('active');overlay.classList.remove('active');document.body.style.overflow='';}
+        function toggleEssay(btn){
+            const full=btn.nextElementSibling;
+            if(full.classList.contains('visible')){
+                full.classList.remove('visible');btn.textContent='📖 阅读全文';btn.classList.remove('expanded');
+            }else{
+                full.classList.add('visible');btn.textContent='📕 收起全文';btn.classList.add('expanded');
+            }
+        }
+    </script>
+
+</body>
+</html>

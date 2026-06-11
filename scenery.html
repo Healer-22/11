@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>校园风景 - 铝的生活碎记</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="overlay" id="overlay"></div>
+
+    <!-- 顶部导航栏 -->
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">铝的生活碎记</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="about.html">关于我</a></li>
+            <li><a href="campus.html">校园日常</a></li>
+            <li><a href="hobbies.html">兴趣爱好</a></li>
+            <li><a href="essays.html">生活随笔</a></li>
+            <li><a href="contact.html">留言联系</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="菜单">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- 返回首页按钮 -->
+    <a href="index.html" class="home-btn-top" title="返回首页">🏠 返回首页</a>
+
+    <!-- 灯箱 -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">✕</button>
+        <img src="" alt="风景大图" id="lightboxImg">
+    </div>
+
+    <!-- 主内容 -->
+    <section class="section food" id="scenery">
+        <!-- 面包屑导航 -->
+        <div class="breadcrumb">
+            <a href="index.html">首页</a><span>›</span><a href="campus.html">校园日常</a><span>›</span>校园风景
+        </div>
+
+        <!-- ===== 一、头部横幅 ===== -->
+        <div class="food-banner">
+            <img src="https://picsum.photos/seed/yangpu-banner/1000/430" alt="昆明学院洋浦校区" loading="lazy">
+            <div class="banner-overlay">
+                <h2>🏛️ 昆明学院洋浦校区 · 四季光影</h2>
+                <p>用镜头记录洋浦校园的每一个动人瞬间</p>
+            </div>
+        </div>
+
+        <!-- 分类锚点导航 -->
+        <div class="food-cat-nav">
+            <a href="#lake">💙 听心湖畔</a>
+            <a href="#library">📖 图书馆剪影</a>
+            <a href="#teaching">🏫 教学楼日常</a>
+            <a href="#seasons">🌸 四季校园</a>
+            <a href="#gallery">📸 全景相册</a>
+        </div>
+
+        <!-- ===== 二、地标打卡区 ===== -->
+
+        <!-- 板块1：听心湖畔 -->
+        <h3 class="food-section-title" id="lake">💙 听心湖畔</h3>
+        <p class="section-subtitle">洋浦校区的灵魂所在——静坐湖边，听风、看云、想心事</p>
+        <div class="food-grid">
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/lake1/800/600')">
+                <img src="https://picsum.photos/seed/lake1/400/300" alt="听心湖晨光" loading="lazy">
+                <div class="food-info">
+                    <h4>🌅 湖畔晨光</h4>
+                    <p>清晨薄雾中的听心湖，湖面如镜，倒映着初升的太阳和远处的教学楼</p>
+                    <span class="food-tag">⭐ 7:00AM</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/lake2/800/600')">
+                <img src="https://picsum.photos/seed/lake2/400/300" alt="听心湖晚霞" loading="lazy">
+                <div class="food-info">
+                    <h4>🌇 湖畔晚霞</h4>
+                    <p>傍晚时分，橘色的晚霞洒满湖面——这是洋浦一天中最温柔的时刻</p>
+                    <span class="food-tag">⭐ 18:30PM</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/lake3/800/600')">
+                <img src="https://picsum.photos/seed/lake3/400/300" alt="湖边散步" loading="lazy">
+                <div class="food-info">
+                    <h4>🚶 湖边散步</h4>
+                    <p>晚饭后绕湖一圈，看湖中锦鲤游弋，听岸边柳树沙沙作响，惬意又治愈</p>
+                    <span class="food-tag">⭐ 每日仪式</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/lake4/800/600')">
+                <img src="https://picsum.photos/seed/lake4/400/300" alt="湖边长椅" loading="lazy">
+                <div class="food-info">
+                    <h4>📖 湖边长椅</h4>
+                    <p>湖畔长椅是晨读者的专属座位，一本书、一杯豆浆，开启充实的一天</p>
+                    <span class="food-tag">⭐ 晨读圣地</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/lake5/800/600')">
+                <img src="https://picsum.photos/seed/lake5/400/300" alt="湖心小岛" loading="lazy">
+                <div class="food-info">
+                    <h4>🏝️ 湖心小岛</h4>
+                    <p>湖中央的绿岛上栖息着白鹭和野鸭，偶尔飞过的水鸟让湖面瞬间灵动起来</p>
+                    <span class="food-tag">⭐ 生态之美</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/lake6/800/600')">
+                <img src="https://picsum.photos/seed/lake6/400/300" alt="听心湖夜景" loading="lazy">
+                <div class="food-info">
+                    <h4>🌙 湖畔夜色</h4>
+                    <p>路灯亮起，湖面倒映着点点灯光——夜晚的听心湖静谧而浪漫</p>
+                    <span class="food-tag">⭐ 21:00PM</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 板块2：图书馆剪影 -->
+        <h3 class="food-section-title" id="library">📖 图书馆剪影</h3>
+        <p class="section-subtitle">洋浦的知识殿堂——窗外的风景和窗内的奋斗，同样动人</p>
+        <div class="food-grid">
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/lib1/800/600')">
+                <img src="https://picsum.photos/seed/lib1/400/300" alt="图书馆外观" loading="lazy">
+                <div class="food-info">
+                    <h4>🏛️ 图书馆全景</h4>
+                    <p>洋浦校区标志性建筑，现代设计融合云南元素，是每个昆院学子心中的骄傲</p>
+                    <span class="food-tag">⭐ 地标建筑</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/lib2/800/600')">
+                <img src="https://picsum.photos/seed/lib2/400/300" alt="自习窗外日落" loading="lazy">
+                <div class="food-info">
+                    <h4>🌅 自习窗外的日落</h4>
+                    <p>在三楼靠窗的位置自习，抬头就能看到落日映在教学楼玻璃幕墙上的金色反光</p>
+                    <span class="food-tag">⭐ 治愈瞬间</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/lib3/800/600')">
+                <img src="https://picsum.photos/seed/lib3/400/300" alt="图书馆夜景" loading="lazy">
+                <div class="food-info">
+                    <h4>🌙 图书馆夜景</h4>
+                    <p>夜幕降临后图书馆灯火通明，通体发光的建筑倒映在听心湖中，美得像一幅画</p>
+                    <span class="food-tag">⭐ 最美夜景</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/lib4/800/600')">
+                <img src="https://picsum.photos/seed/lib4/400/300" alt="图书馆内部" loading="lazy">
+                <div class="food-info">
+                    <h4>📚 书架之间</h4>
+                    <p>穿梭在高大的书架之间，指尖划过一本本书脊——在图书馆里"迷路"也是一种享受</p>
+                    <span class="food-tag">⭐ 书香时光</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/lib5/800/600')">
+                <img src="https://picsum.photos/seed/lib5/400/300" alt="考试周图书馆" loading="lazy">
+                <div class="food-info">
+                    <h4>💪 考试周的坚守</h4>
+                    <p>期末季一座难求，走廊里都坐满了背书的人——这是洋浦最热血的风景线</p>
+                    <span class="food-tag">⭐ 奋斗记忆</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/lib6/800/600')">
+                <img src="https://picsum.photos/seed/lib6/400/300" alt="图书馆广场" loading="lazy">
+                <div class="food-info">
+                    <h4>☀️ 图书馆广场</h4>
+                    <p>馆前大台阶是晒太阳、等人的好地方，周末常有同学坐着聊天、弹吉他</p>
+                    <span class="food-tag">⭐ 社交角落</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 板块3：教学楼日常 -->
+        <h3 class="food-section-title" id="teaching">🏫 教学楼日常</h3>
+        <p class="section-subtitle">每天穿梭其中的教学楼，藏着洋浦最真实的生活剪影</p>
+        <div class="food-grid">
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/teach1/800/600')">
+                <img src="https://picsum.photos/seed/teach1/400/300" alt="博雅楼" loading="lazy">
+                <div class="food-info">
+                    <h4>🏫 博雅楼</h4>
+                    <p>洋浦主教学楼之一，楼前广场常有社团摆点和文艺演出，是校园活力中心</p>
+                    <span class="food-tag">⭐ 人文荟萃</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/teach2/800/600')">
+                <img src="https://picsum.photos/seed/teach2/400/300" alt="博识楼机房" loading="lazy">
+                <div class="food-info">
+                    <h4>💻 博识楼 · 机房</h4>
+                    <p>大数据专业的第二个家——在这里敲下无数行代码，从报错到跑通是每日循环</p>
+                    <span class="food-tag">⭐ 码农基地</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/teach3/800/600')">
+                <img src="https://picsum.photos/seed/teach3/400/300" alt="林荫道" loading="lazy">
+                <div class="food-info">
+                    <h4>🌳 林荫大道</h4>
+                    <p>连接教学楼和宿舍的主干道，法国梧桐在头顶搭成绿色隧道，夏天走起来特别凉快</p>
+                    <span class="food-tag">⭐ 最美上学路</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/teach4/800/600')">
+                <img src="https://picsum.photos/seed/teach4/400/300" alt="教室光影" loading="lazy">
+                <div class="food-info">
+                    <h4>☀️ 教室光影</h4>
+                    <p>下午三点的阳光斜斜地照进教室，在黑板上画出窗格的影子——这是上课走神时最美的画面</p>
+                    <span class="food-tag">⭐ 午后温柔</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/teach5/800/600')">
+                <img src="https://picsum.photos/seed/teach5/400/300" alt="课间走廊" loading="lazy">
+                <div class="food-info">
+                    <h4>🚶 课间走廊</h4>
+                    <p>下课铃响后走廊瞬间热闹起来，抱着书换教室的人群像潮水一样涌动——这就是大学</p>
+                    <span class="food-tag">⭐ 校园脉搏</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/teach6/800/600')">
+                <img src="https://picsum.photos/seed/teach6/400/300" alt="操场跑道" loading="lazy">
+                <div class="food-info">
+                    <h4>🏟️ 田径场</h4>
+                    <p>红色跑道和绿色草坪是洋浦的运动中心，晨跑、夜跑、体测——这里承载了太多汗水</p>
+                    <span class="food-tag">⭐ 活力之源</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 板块4：四季校园 -->
+        <h3 class="food-section-title" id="seasons">🌸 四季校园</h3>
+        <p class="section-subtitle">洋浦校区的春夏秋冬，每个季节都有独属于它的色彩</p>
+        <div class="food-grid">
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/yangpu-spring/800/600')">
+                <img src="https://picsum.photos/seed/yangpu-spring/400/300" alt="春樱" loading="lazy">
+                <div class="food-info">
+                    <h4>🌸 春 · 樱花漫道</h4>
+                    <p>三月春风里，听心湖畔的樱花树齐齐绽放，粉白花瓣飘落湖面——洋浦最美的季节</p>
+                    <span class="food-tag">🌸 3月-4月</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/yangpu-summer/800/600')">
+                <img src="https://picsum.photos/seed/yangpu-summer/400/300" alt="夏绿" loading="lazy">
+                <div class="food-info">
+                    <h4>☀️ 夏 · 绿树浓荫</h4>
+                    <p>梧桐叶绿得发亮、听心湖荷花盛开——昆明的夏天不闷热，是一年中最适合户外活动的季节</p>
+                    <span class="food-tag">☀️ 6月-8月</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/yangpu-autumn/800/600')">
+                <img src="https://picsum.photos/seed/yangpu-autumn/400/300" alt="秋银杏" loading="lazy">
+                <div class="food-info">
+                    <h4>🍂 秋 · 银杏金黄</h4>
+                    <p>图书馆前的银杏大道换上金装，落叶铺成金色地毯——洋浦秋天是拍毕业照的最佳背景</p>
+                    <span class="food-tag">🍂 10月-11月</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/yangpu-winter/800/600')">
+                <img src="https://picsum.photos/seed/yangpu-winter/400/300" alt="冬景" loading="lazy">
+                <div class="food-info">
+                    <h4>❄️ 冬 · 暖阳依旧</h4>
+                    <p>昆明的冬天没有严寒，阳光温暖如春。红嘴鸥偶尔从翠湖飞到听心湖串门——冬日限定惊喜</p>
+                    <span class="food-tag">❄️ 12月-2月</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== 三、校园全景相册 ===== -->
+        <h3 class="food-section-title" id="gallery">📸 校园全景相册</h3>
+        <p class="section-subtitle">那些散落在洋浦校园各个角落的风景碎片（点击图片可放大查看）</p>
+
+        <div class="masonry-wall">
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/yp1/600/750')">
+                <img src="https://picsum.photos/seed/yp1/400/520" alt="洋浦风景1" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/yp2/600/500')">
+                <img src="https://picsum.photos/seed/yp2/400/350" alt="洋浦风景2" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/yp3/600/650')">
+                <img src="https://picsum.photos/seed/yp3/400/450" alt="洋浦风景3" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/yp4/600/800')">
+                <img src="https://picsum.photos/seed/yp4/400/560" alt="洋浦风景4" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/yp5/600/550')">
+                <img src="https://picsum.photos/seed/yp5/400/380" alt="洋浦风景5" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/yp6/600/700')">
+                <img src="https://picsum.photos/seed/yp6/400/480" alt="洋浦风景6" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/yp7/600/600')">
+                <img src="https://picsum.photos/seed/yp7/400/420" alt="洋浦风景7" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/yp8/600/500')">
+                <img src="https://picsum.photos/seed/yp8/400/340" alt="洋浦风景8" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/yp9/600/750')">
+                <img src="https://picsum.photos/seed/yp9/400/530" alt="洋浦风景9" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/yp10/600/600')">
+                <img src="https://picsum.photos/seed/yp10/400/400" alt="洋浦风景10" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/yp11/600/650')">
+                <img src="https://picsum.photos/seed/yp11/400/460" alt="洋浦风景11" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/yp12/600/700')">
+                <img src="https://picsum.photos/seed/yp12/400/490" alt="洋浦风景12" loading="lazy">
+            </div>
+        </div>
+
+        <!-- 洋浦校园简介 -->
+        <div class="knowledge-sections" style="max-width:900px;width:100%;margin-top:40px;">
+            <div class="knowledge-block">
+                <div class="block-icon">🏛️</div>
+                <h3>关于昆明学院洋浦校区</h3>
+                <ul>
+                    <li><strong>地理位置：</strong>坐落于昆明市经济技术开发区浦新路2号，毗邻滇池与西山，依山傍水、环境清幽</li>
+                    <li><strong>校园面积：</strong>占地约2400余亩，绿化覆盖率超过60%，是名副其实的"山水园林式校园"</li>
+                    <li><strong>听心湖：</strong>洋浦校区的核心景观，湖名取自"静听心声"之意，是师生散步休憩、晨读交流的最佳场所</li>
+                    <li><strong>建筑风格：</strong>融合现代建筑与云南地域元素，红砖白墙、绿树掩映，既庄重大气又不失温馨典雅</li>
+                    <li><strong>园林特色：</strong>校园内遍植樱花、银杏、海棠和蓝花楹，四季有花、全年常绿，被誉为"云南最美大学校园"之一</li>
+                </ul>
+                <div class="highlight-box">
+                    💬 <strong>写在最后：</strong>在洋浦校区的每一天都值得被记录。听心湖的晨雾、图书馆的落日、林荫道的光影、四季更迭的色彩——这些看似平凡的风景，构成了我们青春里最温柔的底色。愿多年以后回看这些照片，还能想起在洋浦度过的每一个闪闪发光的日子。
+                </div>
+            </div>
+        </div>
+
+        <!-- 返回校园日常 -->
+        <div class="back-link-row">
+            <a href="campus.html">← 返回校园日常</a>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p class="copyright">©2026 段祥铝 个人生活记录网站</p>
+        <p class="info">学号：23110941054 | 数据科学与大数据技术专业</p>
+        <p class="tech">网站技术：HTML + CSS + 原生 JavaScript</p>
+    </footer>
+
+    <!-- 回到顶部按钮 -->
+    <button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+
+    <script>
+        // 导航栏滚动变色
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 60) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+            if (window.scrollY > 500) backToTop.classList.add('visible');
+            else backToTop.classList.remove('visible');
+        });
+        backToTop.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+        // 手机端汉堡菜单
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        const overlay = document.getElementById('overlay');
+        hamburger.addEventListener('click', function() {
+            hamburger.classList.toggle('active'); navLinks.classList.toggle('active'); overlay.classList.toggle('active');
+            document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
+        });
+        overlay.addEventListener('click', function() {
+            hamburger.classList.remove('active'); navLinks.classList.remove('active'); overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+        function closeMenu() {
+            hamburger.classList.remove('active'); navLinks.classList.remove('active'); overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        // 图片灯箱
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightboxImg');
+        const lightboxClose = document.getElementById('lightboxClose');
+
+        function openLightbox(src) {
+            lightboxImg.src = src;
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        lightboxClose.addEventListener('click', function() {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+
+        lightbox.addEventListener('click', function(e) {
+            if (e.target === lightbox) {
+                lightbox.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        });
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+                lightbox.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        });
+    </script>
+
+</body>
+</html>

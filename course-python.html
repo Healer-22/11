@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python数据分析 - 铝的生活碎记</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="overlay" id="overlay"></div>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">铝的生活碎记</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="about.html">关于我</a></li>
+            <li><a href="campus.html">校园日常</a></li>
+            <li><a href="hobbies.html">兴趣爱好</a></li>
+            <li><a href="essays.html">生活随笔</a></li>
+            <li><a href="contact.html">留言联系</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="菜单">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <section class="section course-detail" id="course">
+        <div class="breadcrumb">
+            <a href="index.html">首页</a><span>›</span><a href="campus.html">校园日常</a><span>›</span><a href="courses.html">课堂学习</a><span>›</span>Python数据分析
+        </div>
+
+        <div class="course-header">
+            <span class="course-badge">🐍 专业核心课</span>
+            <h2 class="section-title">Python 数据分析</h2>
+            <p>用代码探索数据的奥秘，从入门到实战</p>
+        </div>
+
+        <div class="knowledge-sections">
+
+            <!-- 知识内容 -->
+            <div class="knowledge-block">
+                <div class="block-icon">📖</div>
+                <h3>一、知识内容</h3>
+                <ul>
+                    <li><strong>Python 基础语法：</strong>变量、数据类型、循环、函数、列表推导式等核心语法</li>
+                    <li><strong>NumPy 数值计算：</strong>数组操作、矩阵运算、广播机制、随机数生成</li>
+                    <li><strong>Pandas 数据处理：</strong>DataFrame 创建与操作、数据筛选、分组聚合（groupby）、透视表</li>
+                    <li><strong>数据清洗：</strong>缺失值处理（dropna / fillna）、重复值删除、数据类型转换、异常值检测</li>
+                    <li><strong>Matplotlib 绑图：</strong>折线图、柱状图、散点图、饼图的基本绑制与样式美化</li>
+                    <li><strong>统计分析入门：</strong>描述性统计、相关性分析、假设检验基础</li>
+                </ul>
+            </div>
+
+            <!-- 学习方法 -->
+            <div class="knowledge-block">
+                <div class="block-icon">💡</div>
+                <h3>二、学习方法</h3>
+                <ul>
+                    <li><strong>动手优先：</strong>每学一个知识点立刻在 Jupyter Notebook 中敲一遍代码，边学边练</li>
+                    <li><strong>小项目驱动：</strong>用真实数据集（如豆瓣电影数据、天气数据）做完整分析流程</li>
+                    <li><strong>善用文档：</strong>遇到不会的函数先查官方文档和 Stack Overflow，养成查阅习惯</li>
+                    <li><strong>笔记归纳：</strong>用 Markdown 整理常用代码片段和踩坑记录，建立个人代码库</li>
+                    <li><strong>思维导图：</strong>将 Pandas 各函数分类整理成思维导图，理清数据处理的全流程</li>
+                </ul>
+                <div class="highlight-box">
+                    💬 <strong>个人心得：</strong>不要试图背下所有 API，关键是理解"数据处理的思维方式"——先观察数据形状，再想清楚操作目的，最后查对应函数即可。
+                </div>
+            </div>
+
+            <!-- 学习感悟 -->
+            <div class="knowledge-block">
+                <div class="block-icon">✍️</div>
+                <h3>三、学习感悟</h3>
+                <ul>
+                    <li>刚接触 Pandas 时被大量的函数和参数吓到，但坚持用真实数据练习两周后，逐渐体会到"数据在手，随心所欲"的感觉</li>
+                    <li>第一次用 groupby 成功聚合出一份统计报表时，那种成就感让整个晚自习都变得格外充实</li>
+                    <li>数据分析最迷人的地方在于：一堆看似杂乱无章的数据，经过几行代码就能变成清晰的洞察</li>
+                    <li>课后喜欢找一些有趣的公开数据集（比如 B 站热门视频、豆瓣 TOP250）做练习，把作业变成兴趣</li>
+                    <li>Python 是一门值得一直学下去的语言，它不仅是一门技术工具，更是一种"用逻辑解决问题"的思维训练</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p class="copyright">©2026 段祥铝 个人生活记录网站</p>
+        <p class="info">学号：23110941054 | 数据科学与大数据技术专业</p>
+        <p class="tech">网站技术：HTML + CSS + 原生 JavaScript</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 60) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+            if (window.scrollY > 500) backToTop.classList.add('visible');
+            else backToTop.classList.remove('visible');
+        });
+        backToTop.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        const overlay = document.getElementById('overlay');
+        hamburger.addEventListener('click', function() {
+            hamburger.classList.toggle('active');
+            navLinks.classList.toggle('active');
+            overlay.classList.toggle('active');
+            document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
+        });
+        overlay.addEventListener('click', function() {
+            hamburger.classList.remove('active');
+            navLinks.classList.remove('active');
+            overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+        function closeMenu() {
+            hamburger.classList.remove('active');
+            navLinks.classList.remove('active');
+            overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+    </script>
+
+</body>
+</html>

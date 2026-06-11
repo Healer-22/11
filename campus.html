@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>校园日常 - 铝的生活碎记</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="overlay" id="overlay"></div>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">铝的生活碎记</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="about.html">关于我</a></li>
+            <li><a href="campus.html" class="active-page">校园日常</a></li>
+            <li><a href="hobbies.html">兴趣爱好</a></li>
+            <li><a href="essays.html">生活随笔</a></li>
+            <li><a href="contact.html">留言联系</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="菜单">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <section class="section campus" id="campus">
+        <h2 class="section-title">校园日常记录</h2>
+        <p class="section-subtitle">用镜头和文字，记录大学时光的每一帧</p>
+        <div class="card-grid">
+            <!-- 课堂学习 —— 链接到课程主页 -->
+            <a href="courses.html" class="card" style="display:block; text-decoration:none; color:inherit;">
+                <img src="https://picsum.photos/seed/classroom/600/337" alt="课堂学习" loading="lazy">
+                <div class="card-body">
+                    <h4>📚 课堂学习 <span style="font-size:0.75rem;color:var(--sky-blue);">→ 查看课程详情</span></h4>
+                    <p>大数据专业课：Python数据分析、数据库原理、数据可视化、大数据技术基础。点击卡片进入各门课程的知识内容、学习方法与学习感悟。</p>
+                </div>
+            </a>
+            <!-- 校园风景 —— 链接到风景主页 -->
+            <a href="scenery.html" class="card" style="display:block; text-decoration:none; color:inherit;">
+                <img src="https://picsum.photos/seed/campussunset/600/337" alt="校园风景" loading="lazy">
+                <div class="card-body">
+                    <h4>🌅 校园风景 <span style="font-size:0.75rem;color:var(--sky-blue);">→ 探索校园美景</span></h4>
+                    <p>听心湖畔的晨光、图书馆外的落日、校园建筑的四季光影——点击卡片查看昆明学院校园全景、地标建筑与四季风光。</p>
+                </div>
+            </a>
+            <!-- 三餐日常 —— 链接到美食页 -->
+            <a href="food.html" class="card" style="display:block; text-decoration:none; color:inherit;">
+                <img src="https://picsum.photos/seed/canteen/600/337" alt="食堂美食" loading="lazy">
+                <div class="card-body">
+                    <h4>🍜 三餐日常 <span style="font-size:0.75rem;color:var(--sky-blue);">→ 探索美食地图</span></h4>
+                    <p>食堂宝藏窗口、宿舍深夜小煮、校外探店合集——点击卡片查看我的干饭日常，一起解锁校园美食地图。</p>
+                </div>
+            </a>
+            <!-- 课余活动 —— 链接到活动页 -->
+            <a href="activities.html" class="card" style="display:block; text-decoration:none; color:inherit;">
+                <img src="https://picsum.photos/seed/playground/600/337" alt="课余活动" loading="lazy">
+                <div class="card-body">
+                    <h4>🏃 课余活动 <span style="font-size:0.75rem;color:var(--sky-blue);">→ 查看我的课余时光</span></h4>
+                    <p>操场慢跑、城市探店、公园漫步、社团日常——点击卡片看看我在课堂之外的多彩生活。</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p class="copyright">©2026 段祥铝 个人生活记录网站</p>
+        <p class="info">学号：23110941054 | 数据科学与大数据技术专业</p>
+        <p class="tech">网站技术：HTML + CSS + 原生 JavaScript</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 60) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+            if (window.scrollY > 500) backToTop.classList.add('visible');
+            else backToTop.classList.remove('visible');
+        });
+        backToTop.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        const overlay = document.getElementById('overlay');
+        hamburger.addEventListener('click', function() {
+            hamburger.classList.toggle('active'); navLinks.classList.toggle('active'); overlay.classList.toggle('active');
+            document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
+        });
+        overlay.addEventListener('click', function() {
+            hamburger.classList.remove('active'); navLinks.classList.remove('active'); overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+        function closeMenu() {
+            hamburger.classList.remove('active'); navLinks.classList.remove('active'); overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+    </script>
+
+</body>
+</html>

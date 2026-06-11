@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>闲暇习惯 - 铝的生活碎记</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="overlay" id="overlay"></div>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">铝的生活碎记</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="about.html">关于我</a></li>
+            <li><a href="campus.html">校园日常</a></li>
+            <li><a href="hobbies.html">兴趣爱好</a></li>
+            <li><a href="essays.html">生活随笔</a></li>
+            <li><a href="contact.html">留言联系</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="菜单">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <a href="index.html" class="home-btn-top" title="返回首页">🏠 返回首页</a>
+
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">✕</button>
+        <img src="" alt="大图查看" id="lightboxImg">
+    </div>
+
+    <section class="section food" id="habits">
+        <div class="breadcrumb">
+            <a href="index.html">首页</a><span>›</span><a href="hobbies.html">兴趣爱好</a><span>›</span>闲暇习惯
+        </div>
+
+        <!-- 头部横幅 -->
+        <div class="food-banner">
+            <img src="https://picsum.photos/seed/habits-banner/1000/430" alt="暖黄灯光桌面" loading="lazy">
+            <div class="banner-overlay">
+                <h2>🌙 独处时光 · 慢下来的美好</h2>
+                <p>睡前随笔 · 宿舍整理 · 治愈小物</p>
+            </div>
+        </div>
+
+        <div class="food-cat-nav">
+            <a href="#journal">📝 睡前随笔</a>
+            <a href="#desk">🪴 宿舍整理</a>
+            <a href="#items">✨ 治愈小物</a>
+        </div>
+
+        <!-- ===== 板块1：睡前随笔 ===== -->
+        <h3 class="food-section-title" id="journal">📝 睡前随笔</h3>
+        <p class="section-subtitle">在一天结束之前，用几行字和自己好好相处</p>
+
+        <div class="knowledge-sections" style="max-width:800px;width:100%;">
+            <div class="knowledge-block" style="border-left-color:var(--accent-orange);">
+                <div class="block-icon">🌙</div>
+                <h3 style="color:#b45309;">5月20日 · 雨后夜晚</h3>
+                <p style="font-size:1rem;line-height:2;color:#555;font-style:italic;">
+                    今天下了很大的雨，从机房跑回宿舍的路上鞋子全湿了。<br>
+                    但推开宿舍门，台灯暖黄的光照着整齐的桌面，<br>
+                    突然觉得这个十几平的小房间好温馨。<br>
+                    冲了一杯热牛奶，翻开枕边的《小王子》，<br>
+                    读到"正是你为玫瑰花费的时间，才使她变得如此重要"——<br>
+                    嗯，今天虽然被淋湿了，但还是值得被记录的一天。
+                </p>
+                <span class="food-tag">🌙 睡前23:12</span>
+            </div>
+
+            <div class="knowledge-block" style="border-left-color:#6bc4a6;">
+                <div class="block-icon">💭</div>
+                <h3 style="color:#2d6a4f;">5月15日 · 周末独处</h3>
+                <p style="font-size:1rem;line-height:2;color:#555;font-style:italic;">
+                    今天是一个"零社交"的周六。<br>
+                    睡到自然醒，去食堂慢悠悠吃了早餐，<br>
+                    回来把桌面重新整理了一遍，换了新的桌布。<br>
+                    下午用Python画了一张家里的消费饼图，<br>
+                    晚上看了一部纪录片，写了300字的观后感。<br>
+                    没有任何社交的一天，却感觉比任何一天都充实。<br>
+                    大概这就是内向者的充电方式吧。
+                </p>
+                <span class="food-tag">🌙 睡前22:40</span>
+            </div>
+
+            <div class="knowledge-block" style="border-left-color:#8b5cf6;">
+                <div class="block-icon">🌟</div>
+                <h3 style="color:#5b21b6;">5月8日 · 考试结束</h3>
+                <p style="font-size:1rem;line-height:2;color:#555;font-style:italic;">
+                    数据库期末考完了！走出考场那一刻长舒一口气。<br>
+                    回宿舍的路上看到听心湖的晚霞特别美，<br>
+                    停下来拍了好几张照片——已经很久没有这样停下来过了。<br>
+                    晚上把备考期间堆成山的笔记收拾整齐，<br>
+                    把桌面擦得干干净净，点上刚买的栀子花香薰——<br>
+                    新的一章要开始了。
+                </p>
+                <span class="food-tag">🌙 睡前23:45</span>
+            </div>
+        </div>
+
+        <!-- ===== 板块2：宿舍整理 ===== -->
+        <h3 class="food-section-title" id="desk">🪴 宿舍整理</h3>
+        <p class="section-subtitle">整理桌面，就是整理心情——干净的空间带来干净的思绪</p>
+
+        <div class="food-grid">
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/desk1/800/600')">
+                <img src="https://picsum.photos/seed/desk1/400/300" alt="桌面全景" loading="lazy">
+                <div class="food-info">
+                    <h4>📸 桌面全景</h4>
+                    <p>我的宿舍小天地：笔记本+外接显示器+台灯+书架——简洁够用就好，不追求花哨</p>
+                    <span class="food-tag">🪴 极简主义</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/desk2/800/600')">
+                <img src="https://picsum.photos/seed/desk2/400/300" alt="收纳前后对比" loading="lazy">
+                <div class="food-info">
+                    <h4>🔄 收纳前后对比</h4>
+                    <p>左边是考试周堆满笔记的"灾难现场"，右边是整理后的"治愈空间"——整理真的有魔力</p>
+                    <span class="food-tag">🪴 断舍离</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/desk3/800/600')">
+                <img src="https://picsum.photos/seed/desk3/400/300" alt="书架角落" loading="lazy">
+                <div class="food-info">
+                    <h4>📚 书架角落</h4>
+                    <p>上层放专业课书，中层放文学类，下层是笔记本和文具——每一层都有自己的秩序</p>
+                    <span class="food-tag">🪴 井然有序</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/desk4/800/600')">
+                <img src="https://picsum.photos/seed/desk4/400/300" alt="线缆收纳" loading="lazy">
+                <div class="food-info">
+                    <h4>🔌 线缆收纳术</h4>
+                    <p>数据线、充电线、网线全部用魔术贴捆好藏在桌下——桌面无线化是整洁的第一步</p>
+                    <span class="food-tag">🪴 隐藏杂乱</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/desk5/800/600')">
+                <img src="https://picsum.photos/seed/desk5/400/300" alt="桌面细节" loading="lazy">
+                <div class="food-info">
+                    <h4>🌿 桌面上的小绿植</h4>
+                    <p>9.9包邮的多肉盆栽，放在显示器旁边刚刚好——一点绿色让整个桌面都有了生机</p>
+                    <span class="food-tag">🪴 生活美学</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/desk6/800/600')">
+                <img src="https://picsum.photos/seed/desk6/400/300" alt="周末整理" loading="lazy">
+                <div class="food-info">
+                    <h4>🧹 周末大扫除</h4>
+                    <p>每两周彻底打扫一次：擦桌子、拖地、换床单——干净的宿舍是高效学习的基础</p>
+                    <span class="food-tag">🪴 定期仪式</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== 板块3：治愈小物 ===== -->
+        <h3 class="food-section-title" id="items">✨ 治愈小物</h3>
+        <p class="section-subtitle">那些不贵却让生活幸福感翻倍的小物件——每一个都是我的精神充电宝</p>
+
+        <div class="food-grid">
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/item1/800/600')">
+                <img src="https://picsum.photos/seed/item1/400/300" alt="台灯" loading="lazy">
+                <div class="food-info">
+                    <h4>💡 暖光台灯</h4>
+                    <p>三档调光+护眼模式，暖黄光模式下看书写字超级温馨。宿舍熄灯后的光之守护者</p>
+                    <span class="food-tag">¥49</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/item2/800/600')">
+                <img src="https://picsum.photos/seed/item2/400/300" alt="香薰" loading="lazy">
+                <div class="food-info">
+                    <h4>🕯️ 栀子花香薰</h4>
+                    <p>超市随手买的，没想到成了宿舍必备。淡淡的栀子花香让整个房间都温柔了</p>
+                    <span class="food-tag">¥15</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/item3/800/600')">
+                <img src="https://picsum.photos/seed/item3/400/300" alt="手账本" loading="lazy">
+                <div class="food-info">
+                    <h4>📒 方格手账本</h4>
+                    <p>A5大小刚好放进书包，方格内页可以随意画思维导图和代码草图，自由度满分</p>
+                    <span class="food-tag">¥22</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/item4/800/600')">
+                <img src="https://picsum.photos/seed/item4/400/300" alt="咖啡杯" loading="lazy">
+                <div class="food-info">
+                    <h4>☕ 搪瓷咖啡杯</h4>
+                    <p>复古搪瓷材质，每天早上一杯速溶咖啡用它喝——仪式感让三块钱的咖啡也变高级了</p>
+                    <span class="food-tag">¥18</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/item5/800/600')">
+                <img src="https://picsum.photos/seed/item5/400/300" alt="书签" loading="lazy">
+                <div class="food-info">
+                    <h4>🔖 银杏叶书签</h4>
+                    <p>去年秋天在图书馆前捡的银杏叶，夹在书里压干了当书签——免费但独一无二</p>
+                    <span class="food-tag">¥0</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/item6/800/600')">
+                <img src="https://picsum.photos/seed/item6/400/300" alt="蓝牙音箱" loading="lazy">
+                <div class="food-info">
+                    <h4>🔊 迷你蓝牙音箱</h4>
+                    <p>手掌大小，音质够用。整理房间的时候放点背景音乐，整个宿舍都有了咖啡馆的氛围</p>
+                    <span class="food-tag">¥35</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 感悟 -->
+        <div class="knowledge-sections" style="max-width:800px;width:100%;margin-top:40px;">
+            <div class="knowledge-block">
+                <div class="block-icon">🌙</div>
+                <h3>关于这些闲暇习惯</h3>
+                <ul>
+                    <li><strong>睡前随笔是我的情绪出口：</strong>不用写得多好，也不用给谁看。把脑子里乱七八糟的想法变成文字的过程，本身就能带来平静。写着写着，焦虑和疲惫就自己散了。</li>
+                    <li><strong>整理桌面是一种冥想：</strong>每次心烦意乱的时候就开始收拾东西——把书摆正、把线理好、把灰擦掉。等桌面整洁了，心也跟着整洁了。</li>
+                    <li><strong>治愈小物是给自己的温柔：</strong>它们都不贵，但每一件都是我认真挑选的。一盏暖灯、一缕香薰、一本手账——生活里的幸福感，往往来自这些不起眼的角落。</li>
+                </ul>
+                <div class="highlight-box">
+                    💬 <strong>写给同样喜欢独处的你：</strong>不是所有时光都需要轰轰烈烈。睡前写几行字、周末收拾一下桌面、给自己买一个好看的本子——这些看似微不足道的习惯，构成了生活中最稳定也最温柔的部分。在快节奏的大学生活里，保留一些"慢下来的时刻"，是对自己最好的善待。
+                </div>
+            </div>
+        </div>
+
+        <div class="back-link-row">
+            <a href="hobbies.html">← 返回兴趣爱好</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p class="copyright">©2026 段祥铝 个人生活记录网站</p>
+        <p class="info">学号：23110941054 | 数据科学与大数据技术专业</p>
+        <p class="tech">网站技术：HTML + CSS + 原生 JavaScript</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 60) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+            if (window.scrollY > 500) backToTop.classList.add('visible');
+            else backToTop.classList.remove('visible');
+        });
+        backToTop.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        const overlay = document.getElementById('overlay');
+        hamburger.addEventListener('click', function() {
+            hamburger.classList.toggle('active'); navLinks.classList.toggle('active'); overlay.classList.toggle('active');
+            document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
+        });
+        overlay.addEventListener('click', function() {
+            hamburger.classList.remove('active'); navLinks.classList.remove('active'); overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+        function closeMenu() {
+            hamburger.classList.remove('active'); navLinks.classList.remove('active'); overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightboxImg');
+        const lightboxClose = document.getElementById('lightboxClose');
+        function openLightbox(src) {
+            lightboxImg.src = src; lightbox.classList.add('active'); document.body.style.overflow = 'hidden';
+        }
+        lightboxClose.addEventListener('click', function() {
+            lightbox.classList.remove('active'); document.body.style.overflow = '';
+        });
+        lightbox.addEventListener('click', function(e) {
+            if (e.target === lightbox) { lightbox.classList.remove('active'); document.body.style.overflow = ''; }
+        });
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+                lightbox.classList.remove('active'); document.body.style.overflow = '';
+            }
+        });
+    </script>
+
+</body>
+</html>

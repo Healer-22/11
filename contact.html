@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>留言联系 - 铝的生活碎记</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- 遮罩层（手机端菜单用） -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- 顶部导航栏 -->
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">铝的生活碎记</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="about.html">关于我</a></li>
+            <li><a href="campus.html">校园日常</a></li>
+            <li><a href="hobbies.html">兴趣爱好</a></li>
+            <li><a href="essays.html">生活随笔</a></li>
+            <li><a href="contact.html" class="active-page">留言联系</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="菜单">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- 留言&联系 -->
+    <section class="section contact" id="contact">
+        <h2 class="section-title">留言 & 联系</h2>
+        <p class="section-subtitle">欢迎一起交流生活和学习心得</p>
+        <div class="contact-container">
+            <div class="contact-form">
+                <h3>📝 给我留言</h3>
+                <form id="messageForm" onsubmit="handleSubmit(event)">
+                    <input type="text" id="visitorName" placeholder="你的姓名" required>
+                    <textarea id="visitorMessage" placeholder="写下你想说的话..." required></textarea>
+                    <button type="submit">提交留言</button>
+                </form>
+                <p id="formFeedback" style="margin-top:10px;font-size:0.85rem;color:var(--sky-blue);display:none;">感谢你的留言！(静态演示，数据未发送)</p>
+            </div>
+            <div class="contact-info">
+                <h3>📬 联系方式</h3>
+                <p>📧 QQ：2010770291</p>
+                <p>✉️ 邮箱：2010770291@qq.com</p>
+                <p>📱 微信：18287470906</p>
+                <div class="qr-placeholder">微信二维码<br>占位图</div>
+                <p class="welcome">✨ 欢迎一起交流生活、学习心得</p>
+                <p style="font-size:0.9rem;color:#888;line-height:1.8;margin-top:8px;">
+                    🌟 无论你是因为好奇点进来看看，<br>
+                    还是认真读完了每一篇随笔和记录——<br>
+                    都谢谢你在这里停留。<br>
+                    愿你的生活也有书、有歌、有风景，<br>
+                    有值得记录的小确幸。<br>
+                    <strong style="color:var(--accent-orange);">祝你今天开心，明天也开心 💛</strong>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p class="copyright">©2026 段祥铝 个人生活记录网站</p>
+        <p class="info">学号：23110941054 | 数据科学与大数据技术专业</p>
+        <p class="tech">网站技术：HTML + CSS + 原生 JavaScript</p>
+    </footer>
+
+    <!-- 回到顶部按钮 -->
+    <button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 60) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+            if (window.scrollY > 500) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+
+        backToTop.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        const overlay = document.getElementById('overlay');
+
+        hamburger.addEventListener('click', function() {
+            hamburger.classList.toggle('active');
+            navLinks.classList.toggle('active');
+            overlay.classList.toggle('active');
+            document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
+        });
+
+        overlay.addEventListener('click', function() {
+            hamburger.classList.remove('active');
+            navLinks.classList.remove('active');
+            overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+
+        function closeMenu() {
+            hamburger.classList.remove('active');
+            navLinks.classList.remove('active');
+            overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        // 留言表单（静态演示）
+        function handleSubmit(event) {
+            event.preventDefault();
+            const feedback = document.getElementById('formFeedback');
+            feedback.style.display = 'block';
+            feedback.textContent = '感谢你的留言，' + document.getElementById('visitorName').value + '！(本网站为静态网页，留言为演示功能)';
+            document.getElementById('messageForm').reset();
+            setTimeout(function() {
+                feedback.style.display = 'none';
+            }, 4000);
+        }
+    </script>
+
+</body>
+</html>

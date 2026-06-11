@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数据可视化 - 铝的生活碎记</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="overlay" id="overlay"></div>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">铝的生活碎记</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="about.html">关于我</a></li>
+            <li><a href="campus.html">校园日常</a></li>
+            <li><a href="hobbies.html">兴趣爱好</a></li>
+            <li><a href="essays.html">生活随笔</a></li>
+            <li><a href="contact.html">留言联系</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="菜单">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <section class="section course-detail" id="course">
+        <div class="breadcrumb">
+            <a href="index.html">首页</a><span>›</span><a href="campus.html">校园日常</a><span>›</span><a href="courses.html">课堂学习</a><span>›</span>数据可视化
+        </div>
+
+        <div class="course-header">
+            <span class="course-badge">📊 专业方向课</span>
+            <h2 class="section-title">数据可视化</h2>
+            <p>让数据"开口说话"，用图表讲好每一个数据故事</p>
+        </div>
+
+        <div class="knowledge-sections">
+
+            <!-- 知识内容 -->
+            <div class="knowledge-block">
+                <div class="block-icon">📖</div>
+                <h3>一、知识内容</h3>
+                <ul>
+                    <li><strong>可视化设计原则：</strong>数据墨水比、图表诚信原则、色彩搭配基础、Gestalt 视觉感知理论</li>
+                    <li><strong>基础图表类型：</strong>柱状图、折线图、饼图、散点图、热力图、箱线图的使用场景与选择依据</li>
+                    <li><strong>Matplotlib 进阶：</strong>子图布局、自定义样式、中文显示处理、动画输出</li>
+                    <li><strong>Seaborn 统计绘图：</strong>分布图、回归图、分类图、多面板图的快速绑制</li>
+                    <li><strong>ECharts 交互可视化：</strong>配置项结构、地理地图、动态数据刷新、仪表盘设计</li>
+                    <li><strong>Tableau 入门：</strong>拖拽式可视化分析、仪表板设计、故事线制作</li>
+                </ul>
+            </div>
+
+            <!-- 学习方法 -->
+            <div class="knowledge-block">
+                <div class="block-icon">💡</div>
+                <h3>二、学习方法</h3>
+                <ul>
+                    <li><strong>模仿与复刻：</strong>在 ECharts 官网上找优秀案例，一行行理解配置代码，然后复刻出来</li>
+                    <li><strong>图表日记：</strong>每天找一个感兴趣的数据（天气、步数、消费记录），画一张图分享给朋友</li>
+                    <li><strong>色彩工具：</strong>使用 ColorBrewer、Adobe Color 等工具训练配色审美</li>
+                    <li><strong>多看优秀作品：</strong>关注 Tableau Public 上的热门 Viz、Information is Beautiful 等可视化博客</li>
+                    <li><strong>跨界学习：</strong>阅读设计类书籍（如《写给大家看的设计书》），提升视觉表达能力</li>
+                </ul>
+                <div class="highlight-box">
+                    💬 <strong>个人心得：</strong>好的可视化不是堆砌炫酷图表，而是用最合适的图表传达最核心的信息。一张简洁的柱状图往往比花哨的3D饼图更有力量。
+                </div>
+            </div>
+
+            <!-- 学习感悟 -->
+            <div class="knowledge-block">
+                <div class="block-icon">✍️</div>
+                <h3>三、学习感悟</h3>
+                <ul>
+                    <li>数据可视化是我最喜欢的一门课——因为它让我发现，原来代码写出来的东西可以这么"好看"</li>
+                    <li>有一次用 ECharts 把全国天气数据做成动态地图，发到朋友圈后收获了好多赞，那一刻觉得学这个专业很酷</li>
+                    <li>可视化学的不只是技术，更是一种"把复杂变简单"的沟通能力——这项能力在任何领域都适用</li>
+                    <li>配色曾是我的噩梦，后来学会了用调色板工具，终于告别了"红配绿"的尴尬</li>
+                    <li>作为大数据专业的学生，可视化是连接"技术"与"表达"的桥梁，它让冰冷的数据变得有温度</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p class="copyright">©2026 段祥铝 个人生活记录网站</p>
+        <p class="info">学号：23110941054 | 数据科学与大数据技术专业</p>
+        <p class="tech">网站技术：HTML + CSS + 原生 JavaScript</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 60) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+            if (window.scrollY > 500) backToTop.classList.add('visible');
+            else backToTop.classList.remove('visible');
+        });
+        backToTop.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        const overlay = document.getElementById('overlay');
+        hamburger.addEventListener('click', function() {
+            hamburger.classList.toggle('active');
+            navLinks.classList.toggle('active');
+            overlay.classList.toggle('active');
+            document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
+        });
+        overlay.addEventListener('click', function() {
+            hamburger.classList.remove('active');
+            navLinks.classList.remove('active');
+            overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+        function closeMenu() {
+            hamburger.classList.remove('active');
+            navLinks.classList.remove('active');
+            overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+    </script>
+
+</body>
+</html>

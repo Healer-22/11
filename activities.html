@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>课余活动 - 铝的生活碎记</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="overlay" id="overlay"></div>
+
+    <!-- 顶部导航栏 -->
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">铝的生活碎记</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="about.html">关于我</a></li>
+            <li><a href="campus.html">校园日常</a></li>
+            <li><a href="hobbies.html">兴趣爱好</a></li>
+            <li><a href="essays.html">生活随笔</a></li>
+            <li><a href="contact.html">留言联系</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="菜单">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- 返回首页按钮 -->
+    <a href="index.html" class="home-btn-top" title="返回首页">🏠 返回首页</a>
+
+    <!-- 灯箱 -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">✕</button>
+        <img src="" alt="活动大图" id="lightboxImg">
+    </div>
+
+    <!-- 主内容 -->
+    <section class="section food" id="activities">
+        <!-- 面包屑导航 -->
+        <div class="breadcrumb">
+            <a href="index.html">首页</a><span>›</span><a href="campus.html">校园日常</a><span>›</span>课余活动
+        </div>
+
+        <!-- ===== 一、头部横幅 ===== -->
+        <div class="food-banner">
+            <img src="https://picsum.photos/seed/activity-banner/1000/430" alt="课余活动氛围" loading="lazy">
+            <div class="banner-overlay">
+                <h2>🏃 我的课余时光</h2>
+                <p>课堂之外，生活还有更广阔的天地</p>
+            </div>
+        </div>
+
+        <!-- 分类锚点导航 -->
+        <div class="food-cat-nav">
+            <a href="#sports">🏃 校园运动</a>
+            <a href="#explore">🛵 城市探店</a>
+            <a href="#park">🌿 公园漫步</a>
+            <a href="#club">🎭 社团日常</a>
+            <a href="#gallery">📸 活动相册</a>
+        </div>
+
+        <!-- ===== 二、分类展示区 ===== -->
+
+        <!-- 板块1：校园运动 -->
+        <h3 class="food-section-title" id="sports">🏃 校园运动</h3>
+        <div class="food-grid">
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/sport1/800/600')">
+                <img src="https://picsum.photos/seed/sport1/400/300" alt="操场慢跑" loading="lazy">
+                <div class="food-info">
+                    <h4>🌅 操场夜跑</h4>
+                    <p>每晚8点操场5圈，听着歌跑完一身汗，是释放压力最好的方式</p>
+                    <span class="food-tag">⭐ 每日坚持</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/sport2/800/600')">
+                <img src="https://picsum.photos/seed/sport2/400/300" alt="羽毛球" loading="lazy">
+                <div class="food-info">
+                    <h4>🏸 羽毛球时光</h4>
+                    <p>体育馆约上三五好友，一场酣畅淋漓的球赛是周末的保留节目</p>
+                    <span class="food-tag">⭐ 周末必约</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/sport3/800/600')">
+                <img src="https://picsum.photos/seed/sport3/400/300" alt="校园散步" loading="lazy">
+                <div class="food-info">
+                    <h4>🚶 校园散步</h4>
+                    <p>晚饭后沿着听心湖走一圈，看夕阳落下、吹晚风，是最惬意的独处时光</p>
+                    <span class="food-tag">⭐ 治愈时刻</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/sport4/800/600')">
+                <img src="https://picsum.photos/seed/sport4/400/300" alt="运动会" loading="lazy">
+                <div class="food-info">
+                    <h4>🏅 校运会</h4>
+                    <p>作为观众呐喊助威，用相机记录下跑道上拼搏的身影——青春就该这样热烈</p>
+                    <span class="food-tag">⭐ 年度盛事</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 板块2：城市探店 -->
+        <h3 class="food-section-title" id="explore">🛵 城市探店</h3>
+        <div class="food-grid">
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/explore1/800/600')">
+                <img src="https://picsum.photos/seed/explore1/400/300" alt="书店打卡" loading="lazy">
+                <div class="food-info">
+                    <h4>📚 独立书店</h4>
+                    <p>昆明老街里的"东方书店"，民国风装修，安静翻一下午书，出来时夕阳正好</p>
+                    <span class="food-tag">⭐ 精神角落</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/explore2/800/600')">
+                <img src="https://picsum.photos/seed/explore2/400/300" alt="咖啡馆" loading="lazy">
+                <div class="food-info">
+                    <h4>☕ 咖啡小店</h4>
+                    <p>翠湖边上的手冲咖啡馆，点一杯耶加雪菲，看湖水发呆——周末最治愈的打开方式</p>
+                    <span class="food-tag">⭐ 周末仪式</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/explore3/800/600')">
+                <img src="https://picsum.photos/seed/explore3/400/300" alt="文林街美食" loading="lazy">
+                <div class="food-info">
+                    <h4>🍜 文林街扫街</h4>
+                    <p>云大旁边的小吃街，烤猪蹄、包浆豆腐、傣味舂鸡脚，一路走一路吃根本停不下来</p>
+                    <span class="food-tag">⭐ 吃货天堂</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/explore4/800/600')">
+                <img src="https://picsum.photos/seed/explore4/400/300" alt="斗南花市" loading="lazy">
+                <div class="food-info">
+                    <h4>💐 斗南花市</h4>
+                    <p>亚洲最大鲜花市场，10块钱能买一大束玫瑰抱回宿舍，连空气都是香的</p>
+                    <span class="food-tag">⭐ 浪漫治愈</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/explore5/800/600')">
+                <img src="https://picsum.photos/seed/explore5/400/300" alt="博物馆" loading="lazy">
+                <div class="food-info">
+                    <h4>🏛️ 云南省博物馆</h4>
+                    <p>了解古滇国文化和云南多民族历史，每次去都有新收获——免费又充实的好去处</p>
+                    <span class="food-tag">⭐ 涨知识</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/explore6/800/600')">
+                <img src="https://picsum.photos/seed/explore6/400/300" alt="夜市" loading="lazy">
+                <div class="food-info">
+                    <h4>🌙 南强街夜市</h4>
+                    <p>夜幕降临后的南强街才是真正的昆明——灯火通明，小吃摊、手作集市热闹非凡</p>
+                    <span class="food-tag">⭐ 夜生活</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 板块3：公园漫步 -->
+        <h3 class="food-section-title" id="park">🌿 公园漫步</h3>
+        <div class="food-grid">
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/park1/800/600')">
+                <img src="https://picsum.photos/seed/park1/400/300" alt="翠湖公园" loading="lazy">
+                <div class="food-info">
+                    <h4>🦆 翠湖公园</h4>
+                    <p>距离学校不远，每年冬天红嘴鸥从西伯利亚飞来越冬，买袋鸥粮就能和它们亲密互动</p>
+                    <span class="food-tag">⭐ 冬日限定</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/park2/800/600')">
+                <img src="https://picsum.photos/seed/park2/400/300" alt="西山公园" loading="lazy">
+                <div class="food-info">
+                    <h4>⛰️ 西山森林公园</h4>
+                    <p>周末爬山两小时登顶，俯瞰滇池全景——站在龙门上的那一刻，所有疲惫都值得</p>
+                    <span class="food-tag">⭐ 登高望远</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/park3/800/600')">
+                <img src="https://picsum.photos/seed/park3/400/300" alt="大观公园" loading="lazy">
+                <div class="food-info">
+                    <h4>🏯 大观公园</h4>
+                    <p>荷花盛开的季节去最合适，"五百里滇池奔来眼底"的大观楼长联值得细读</p>
+                    <span class="food-tag">⭐ 夏日赏荷</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/park4/800/600')">
+                <img src="https://picsum.photos/seed/park4/400/300" alt="校园周边" loading="lazy">
+                <div class="food-info">
+                    <h4>🌳 校园周边绿地</h4>
+                    <p>学校附近的小公园，人少安静，拿本书就能消磨一个下午——独处的秘密基地</p>
+                    <span class="food-tag">⭐ 秘密基地</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 板块4：社团日常 -->
+        <h3 class="food-section-title" id="club">🎭 社团日常</h3>
+        <div class="food-grid">
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/club1/800/600')">
+                <img src="https://picsum.photos/seed/club1/400/300" alt="社团招新" loading="lazy">
+                <div class="food-info">
+                    <h4>🎪 社团招新</h4>
+                    <p>大一时的百团大战，被学长学姐的热情包围，最终加入了数据科学社和摄影社</p>
+                    <span class="food-tag">⭐ 大一记忆</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/club2/800/600')">
+                <img src="https://picsum.photos/seed/club2/400/300" alt="分享会" loading="lazy">
+                <div class="food-info">
+                    <h4>🎤 技术分享会</h4>
+                    <p>数据科学社每周一次分享，从Python爬虫到机器学习入门，社员轮流主讲</p>
+                    <span class="food-tag">⭐ 共同成长</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/club3/800/600')">
+                <img src="https://picsum.photos/seed/club3/400/300" alt="团建活动" loading="lazy">
+                <div class="food-info">
+                    <h4>🔥 社团团建</h4>
+                    <p>户外烧烤+狼人杀+真心话大冒险，一群志同道合的人在一起，开心到忘记时间</p>
+                    <span class="food-tag">⭐ 快乐回忆</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/club4/800/600')">
+                <img src="https://picsum.photos/seed/club4/400/300" alt="摄影外拍" loading="lazy">
+                <div class="food-info">
+                    <h4>📷 摄影外拍</h4>
+                    <p>摄影社组织去滇池边拍日落，学长教构图、调参数，拍出人生第一张满意的风光片</p>
+                    <span class="food-tag">⭐ 审美提升</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/club5/800/600')">
+                <img src="https://picsum.photos/seed/club5/400/300" alt="志愿服务" loading="lazy">
+                <div class="food-info">
+                    <h4>🤝 志愿活动</h4>
+                    <p>和青协一起去社区做义工，教老人用智能手机——被需要的感觉真的很温暖</p>
+                    <span class="food-tag">⭐ 传递温暖</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/club6/800/600')">
+                <img src="https://picsum.photos/seed/club6/400/300" alt="文艺汇演" loading="lazy">
+                <div class="food-info">
+                    <h4>🎶 校园文艺汇演</h4>
+                    <p>迎新晚会、十佳歌手、话剧社公演——舞台上的每一束光都照进青春记忆里</p>
+                    <span class="food-tag">⭐ 视听盛宴</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== 三、活动相册墙（网格布局） ===== -->
+        <h3 class="food-section-title" id="gallery">📸 活动相册墙</h3>
+        <p class="section-subtitle">那些被镜头定格的生活碎片（点击图片可放大查看）</p>
+
+        <div class="masonry-wall">
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/actg1/600/750')">
+                <img src="https://picsum.photos/seed/actg1/400/520" alt="活动随拍1" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/actg2/600/500')">
+                <img src="https://picsum.photos/seed/actg2/400/360" alt="活动随拍2" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/actg3/600/800')">
+                <img src="https://picsum.photos/seed/actg3/400/580" alt="活动随拍3" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/actg4/600/600')">
+                <img src="https://picsum.photos/seed/actg4/400/400" alt="活动随拍4" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/actg5/600/700')">
+                <img src="https://picsum.photos/seed/actg5/400/480" alt="活动随拍5" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/actg6/600/500')">
+                <img src="https://picsum.photos/seed/actg6/400/340" alt="活动随拍6" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/actg7/600/650')">
+                <img src="https://picsum.photos/seed/actg7/400/440" alt="活动随拍7" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/actg8/600/550')">
+                <img src="https://picsum.photos/seed/actg8/400/380" alt="活动随拍8" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/actg9/600/750')">
+                <img src="https://picsum.photos/seed/actg9/400/530" alt="活动随拍9" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/actg10/600/600')">
+                <img src="https://picsum.photos/seed/actg10/400/410" alt="活动随拍10" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/actg11/600/800')">
+                <img src="https://picsum.photos/seed/actg11/400/560" alt="活动随拍11" loading="lazy">
+            </div>
+            <div class="masonry-item" onclick="openLightbox('https://picsum.photos/seed/actg12/600/500')">
+                <img src="https://picsum.photos/seed/actg12/400/350" alt="活动随拍12" loading="lazy">
+            </div>
+        </div>
+
+        <!-- 课余感悟 -->
+        <div class="knowledge-sections" style="max-width:900px;width:100%;margin-top:40px;">
+            <div class="knowledge-block">
+                <div class="block-icon">📝</div>
+                <h3>课余感悟</h3>
+                <ul>
+                    <li><strong>运动教会我坚持：</strong>从最初跑两圈就喘到能轻松跑完五公里，身体的进步是看得见的正反馈。跑步让我学会了"慢慢来，比较快"这个朴素道理。</li>
+                    <li><strong>探店打开新世界：</strong>在昆明的街头巷尾穿行，发现了好多宝藏小店。一座城市的美好，往往藏在不起眼的角落里，等着你放慢脚步去发现。</li>
+                    <li><strong>公园是城市里的避难所：</strong>心情烦躁的时候，去翠湖坐一坐、看看水鸟，整个人都会被治愈。大自然不需要你做什么，只需要你安静地待在那里。</li>
+                    <li><strong>社团是一次美好的遇见：</strong>如果没有加入数据科学社，我可能不会认识那群一起熬夜写代码、一起爬山拍照的朋友。社团的意义不只是活动本身，更是遇见了谁。</li>
+                </ul>
+                <div class="highlight-box">
+                    💬 <strong>写在最后：</strong>大学最好的东西，一半在课堂上，一半在课余里。书本教会我们知识，而课外活动教会我们如何生活。希望很多年后回头看，我记住的不只是绩点和成绩，还有那些在操场、在小店、在公园、在社团里闪闪发光的日子。
+                </div>
+            </div>
+        </div>
+
+        <!-- 返回校园日常 -->
+        <div class="back-link-row">
+            <a href="campus.html">← 返回校园日常</a>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p class="copyright">©2026 段祥铝 个人生活记录网站</p>
+        <p class="info">学号：23110941054 | 数据科学与大数据技术专业</p>
+        <p class="tech">网站技术：HTML + CSS + 原生 JavaScript</p>
+    </footer>
+
+    <!-- 回到顶部按钮 -->
+    <button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+
+    <script>
+        // 导航栏滚动变色
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 60) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+            if (window.scrollY > 500) backToTop.classList.add('visible');
+            else backToTop.classList.remove('visible');
+        });
+        backToTop.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+        // 手机端汉堡菜单
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        const overlay = document.getElementById('overlay');
+        hamburger.addEventListener('click', function() {
+            hamburger.classList.toggle('active'); navLinks.classList.toggle('active'); overlay.classList.toggle('active');
+            document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
+        });
+        overlay.addEventListener('click', function() {
+            hamburger.classList.remove('active'); navLinks.classList.remove('active'); overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+        function closeMenu() {
+            hamburger.classList.remove('active'); navLinks.classList.remove('active'); overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        // 图片灯箱
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightboxImg');
+        const lightboxClose = document.getElementById('lightboxClose');
+
+        function openLightbox(src) {
+            lightboxImg.src = src;
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        lightboxClose.addEventListener('click', function() {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+
+        lightbox.addEventListener('click', function(e) {
+            if (e.target === lightbox) {
+                lightbox.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        });
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+                lightbox.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        });
+    </script>
+
+</body>
+</html>

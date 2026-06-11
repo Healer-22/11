@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我 - 铝的生活碎记</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+    <div class="overlay" id="overlay"></div>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">铝的生活碎记</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="about.html" class="active-page">关于我</a></li>
+            <li><a href="campus.html">校园日常</a></li>
+            <li><a href="hobbies.html">兴趣爱好</a></li>
+            <li><a href="essays.html">生活随笔</a></li>
+            <li><a href="contact.html">留言联系</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="菜单">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <a href="index.html" class="home-btn-top" title="返回首页">🏠 返回首页</a>
+
+    <!-- ===== 1. 头部横幅区 ===== -->
+    <section class="about-hero" id="hero">
+        <div class="hero-left fade-up">
+            <h1>你好，我是段祥铝</h1>
+            <p class="tech-subtitle">用数据发现世界的美好</p>
+            <p class="student-id">学号：23110941054 | 数据科学与大数据技术专业</p>
+        </div>
+        <div class="hero-right fade-up">
+            <div class="avatar-ring">
+                <img src="https://picsum.photos/seed/avatar-ds/400/400" alt="段祥铝" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 2. 个人数据看板 ===== -->
+    <div class="data-dashboard fade-up" id="dashboard">
+        <div class="data-card">
+            <div class="data-icon">💻</div>
+            <div class="data-number"><span class="counter" data-target="12000">0</span>+</div>
+            <div class="data-label">累计编写 Python 代码行数</div>
+        </div>
+        <div class="data-card">
+            <div class="data-icon">📊</div>
+            <div class="data-number"><span class="counter" data-target="8">0</span></div>
+            <div class="data-label">独立/参与完成数据分析项目</div>
+        </div>
+        <div class="data-card">
+            <div class="data-icon">📚</div>
+            <div class="data-number"><span class="counter" data-target="1500">0</span>+</div>
+            <div class="data-label">专业课程学习时长（小时）</div>
+        </div>
+        <div class="data-card">
+            <div class="data-icon">📖</div>
+            <div class="data-number"><span class="counter" data-target="32">0</span></div>
+            <div class="data-label">技术与人文书籍阅读量</div>
+        </div>
+    </div>
+
+    <!-- ===== 3. 基础信息卡片 ===== -->
+    <section class="section" style="min-height:auto;padding-top:60px;padding-bottom:40px;background:var(--warm-beige);">
+        <div class="info-cards fade-up">
+            <div class="info-card-left">
+                <h3 style="color:var(--text-black);margin-bottom:14px;">📝 个人简介</h3>
+                <p>我是昆明学院洋浦校区数据科学与大数据技术专业的大三学生，热爱用数据解决实际问题。擅长 Python 数据分析与可视化，熟悉机器学习基础算法，正在深入学习大数据处理技术。课余时间喜欢用代码记录生活中的数据——从月度消费分析到歌单词云，每一个小项目都让我更加确信：<strong>数据不仅是数字，更是理解世界的语言。</strong></p>
+            </div>
+            <div class="info-card-right">
+                <h3 style="color:var(--text-black);margin-bottom:14px;">📋 基本信息</h3>
+                <div class="info-row"><span class="info-icon">🏫</span> 学校：昆明学院（洋浦校区）</div>
+                <div class="info-row"><span class="info-icon">📅</span> 入学：2023年9月</div>
+                <div class="info-row"><span class="info-icon">🎯</span> 方向：数据分析、机器学习</div>
+                <div class="info-row"><span class="info-icon">📧</span> 邮箱：2010770291@qq.com</div>
+                <div class="info-row"><span class="info-icon">🐙</span> GitHub：github.com/duanxianglv</div>
+                <div class="info-row"><span class="info-icon">📍</span> 坐标：云南 · 昆明</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 4. 技能雷达图 ===== -->
+    <section class="section" style="min-height:auto;padding-top:40px;padding-bottom:40px;background:#fff;">
+        <h2 class="section-title">📊 技能雷达图</h2>
+        <p class="section-subtitle">6个核心维度，量化我的专业技能栈</p>
+
+        <div class="radar-section fade-up">
+            <div class="radar-chart-wrap">
+                <canvas id="skillRadar"></canvas>
+            </div>
+            <div class="radar-legend">
+                <h4>📌 技能详情</h4>
+                <div class="skill-item">
+                    <span class="skill-dot" style="background:#0EA5E9;"></span>
+                    <div class="skill-info">
+                        <span class="skill-name">编程语言</span>
+                        <span class="skill-desc">Python / SQL / R</span>
+                    </div>
+                    <span class="skill-level" style="color:#0EA5E9;">掌握</span>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-dot" style="background:#6366f1;"></span>
+                    <div class="skill-info">
+                        <span class="skill-name">数据分析</span>
+                        <span class="skill-desc">Pandas / NumPy</span>
+                    </div>
+                    <span class="skill-level" style="color:#6366f1;">精通</span>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-dot" style="background:#22c55e;"></span>
+                    <div class="skill-info">
+                        <span class="skill-name">数据可视化</span>
+                        <span class="skill-desc">Matplotlib / Seaborn / Tableau</span>
+                    </div>
+                    <span class="skill-level" style="color:#22c55e;">精通</span>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-dot" style="background:#f59e0b;"></span>
+                    <div class="skill-info">
+                        <span class="skill-name">机器学习</span>
+                        <span class="skill-desc">Scikit-learn / TensorFlow</span>
+                    </div>
+                    <span class="skill-level" style="color:#f59e0b;">熟悉</span>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-dot" style="background:#ef4444;"></span>
+                    <div class="skill-info">
+                        <span class="skill-name">大数据技术</span>
+                        <span class="skill-desc">Hadoop / Spark</span>
+                    </div>
+                    <span class="skill-level" style="color:#ef4444;">学习</span>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-dot" style="background:#8b5cf6;"></span>
+                    <div class="skill-info">
+                        <span class="skill-name">数据库</span>
+                        <span class="skill-desc">MySQL / MongoDB</span>
+                    </div>
+                    <span class="skill-level" style="color:#8b5cf6;">掌握</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 5. 学习成长时间轴 ===== -->
+    <section class="section" style="min-height:auto;padding-top:40px;padding-bottom:60px;background:var(--warm-beige);">
+        <h2 class="section-title">📅 学习成长时间轴</h2>
+        <p class="section-subtitle">从入门到进阶，每一步都有迹可循</p>
+
+        <div class="timeline fade-up">
+            <div class="timeline-item">
+                <p class="tl-date">2023.09</p>
+                <p class="tl-title">🐣 起点：入学，开始学习 Python 基础</p>
+                <p class="tl-desc">从 print("Hello World") 开始，在博识楼机房第一次感受到代码的魅力</p>
+            </div>
+            <div class="timeline-item">
+                <p class="tl-date">2024.01</p>
+                <p class="tl-title">📈 入门：掌握 Pandas & NumPy</p>
+                <p class="tl-desc">用 Pandas 做数据清洗和聚合分析，第一次体会到"数据在手，随心所欲"的感觉</p>
+            </div>
+            <div class="timeline-item">
+                <p class="tl-date">2024.06</p>
+                <p class="tl-title">🚀 实战：完成第一个数据分析项目</p>
+                <p class="tl-desc">"学生成绩多维度分析"——从数据采集到可视化报告，完整的项目流程走了一遍</p>
+            </div>
+            <div class="timeline-item">
+                <p class="tl-date">2024.09</p>
+                <p class="tl-title">🧠 进阶：学习机器学习基础算法</p>
+                <p class="tl-desc">线性回归、决策树、随机森林——从调包到理解原理，踩了不少坑也收获了不少</p>
+            </div>
+            <div class="timeline-item">
+                <p class="tl-date">2025.03</p>
+                <p class="tl-title">☁️ 拓展：接触大数据技术</p>
+                <p class="tl-desc">Hadoop 伪分布式环境搭建、Spark 数据处理——打开分布式计算的大门</p>
+            </div>
+            <div class="timeline-item">
+                <p class="tl-date">2025.09</p>
+                <p class="tl-title">🎯 沉淀：开始系统整理知识体系</p>
+                <p class="tl-desc">把学过的技术栈梳理成知识图谱，持续更新中——学无止境，但方向越来越清晰</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 6. 专业方向与职业目标 ===== -->
+    <section class="section" style="min-height:auto;padding-top:40px;padding-bottom:60px;background:#fff;">
+        <h2 class="section-title">🎯 专业方向与职业目标</h2>
+        <p class="section-subtitle">明确方向，脚踏实地走好每一步</p>
+
+        <div class="goal-cards fade-up">
+            <div class="goal-card">
+                <div class="goal-icon">📊</div>
+                <h4>核心方向</h4>
+                <p>商业数据分析 · 用户行为分析<br>用数据驱动业务决策，<br>让数字产生实际价值</p>
+            </div>
+            <div class="goal-card">
+                <div class="goal-icon">📚</div>
+                <h4>正在学习</h4>
+                <p>Spark 大数据处理<br>深度学习基础（PyTorch）<br>Tableau 高级可视化</p>
+            </div>
+            <div class="goal-card">
+                <div class="goal-icon">🚀</div>
+                <h4>职业目标</h4>
+                <p>成为一名<strong>数据分析师</strong><br>能独立完成从数据采集到<br>商业洞察的全流程分析</p>
+            </div>
+        </div>
+
+        <div class="back-link-row" style="margin-top:36px;">
+            <a href="index.html">← 返回首页</a>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p class="copyright">©2026 段祥铝 个人生活记录网站</p>
+        <p class="info">学号：23110941054 | 数据科学与大数据技术专业</p>
+        <p class="tech">网站技术：HTML + CSS + 原生 JavaScript + Chart.js</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+
+    <script>
+        // ===== 导航栏 & 回到顶部 =====
+        const navbar=document.getElementById('navbar'),backToTop=document.getElementById('backToTop');
+        window.addEventListener('scroll',function(){
+            if(window.scrollY>60)navbar.classList.add('scrolled');else navbar.classList.remove('scrolled');
+            if(window.scrollY>500)backToTop.classList.add('visible');else backToTop.classList.remove('visible');
+        });
+        backToTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+        // ===== 汉堡菜单 =====
+        const hamburger=document.getElementById('hamburger'),navLinks=document.getElementById('navLinks'),overlay=document.getElementById('overlay');
+        hamburger.addEventListener('click',function(){
+            hamburger.classList.toggle('active');navLinks.classList.toggle('active');overlay.classList.toggle('active');
+            document.body.style.overflow=navLinks.classList.contains('active')?'hidden':'';
+        });
+        overlay.addEventListener('click',function(){
+            hamburger.classList.remove('active');navLinks.classList.remove('active');overlay.classList.remove('active');
+            document.body.style.overflow='';
+        });
+        function closeMenu(){hamburger.classList.remove('active');navLinks.classList.remove('active');overlay.classList.remove('active');document.body.style.overflow='';}
+
+        // ===== 滚动渐显 =====
+        const fadeEls=document.querySelectorAll('.fade-up');
+        const fadeObserver=new IntersectionObserver(entries=>{
+            entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');fadeObserver.unobserve(e.target);}});
+        },{threshold:0.15});
+        fadeEls.forEach(el=>fadeObserver.observe(el));
+
+        // ===== 数字滚动动画 =====
+        const counters=document.querySelectorAll('.counter');
+        let counterAnimated=false;
+        const counterObserver=new IntersectionObserver(entries=>{
+            entries.forEach(e=>{
+                if(e.isIntersecting&&!counterAnimated){
+                    counterAnimated=true;
+                    counters.forEach(c=>{
+                        const target=+c.getAttribute('data-target');
+                        const duration=1800,start=0,startTime=performance.now();
+                        function update(now){
+                            const elapsed=now-startTime,progress=Math.min(elapsed/duration,1);
+                            const eased=1-Math.pow(1-progress,3);
+                            c.textContent=Math.floor(eased*(target-start)+start);
+                            if(progress<1)requestAnimationFrame(update);else c.textContent=target;
+                        }
+                        requestAnimationFrame(update);
+                    });
+                }
+            });
+        },{threshold:0.5});
+        const dashboard=document.getElementById('dashboard');
+        if(dashboard)counterObserver.observe(dashboard);
+
+        // ===== 技能雷达图 (Chart.js) =====
+        const radarCtx=document.getElementById('skillRadar');
+        if(radarCtx){
+            const radarObserver=new IntersectionObserver(entries=>{
+                entries.forEach(e=>{
+                    if(e.isIntersecting&&!window._radarDrawn){
+                        window._radarDrawn=true;
+                        new Chart(radarCtx,{
+                            type:'radar',
+                            data:{
+                                labels:['编程语言','数据分析','数据可视化','机器学习','大数据技术','数据库'],
+                                datasets:[{
+                                    label:'技能掌握度',
+                                    data:[75,85,82,55,38,70],
+                                    backgroundColor:'rgba(14,165,233,0.15)',
+                                    borderColor:'#0EA5E9',
+                                    borderWidth:2.5,
+                                    pointBackgroundColor:['#0EA5E9','#6366f1','#22c55e','#f59e0b','#ef4444','#8b5cf6'],
+                                    pointBorderColor:'#fff',
+                                    pointBorderWidth:2,
+                                    pointRadius:6,
+                                    pointHoverRadius:9,
+                                }]
+                            },
+                            options:{
+                                responsive:true,
+                                maintainAspectRatio:true,
+                                plugins:{legend:{display:false}},
+                                scales:{
+                                    r:{
+                                        beginAtZero:true,max:100,
+                                        ticks:{stepSize:20,font:{size:10},backdropColor:'transparent',color:'#999'},
+                                        grid:{color:'rgba(0,0,0,0.06)'},
+                                        angleLines:{color:'rgba(0,0,0,0.08)'},
+                                        pointLabels:{font:{size:12,weight:'500'},color:'#333'},
+                                    }
+                                },
+                                animation:{duration:1200,easing:'easeOutQuart'}
+                            }
+                        });
+                        radarObserver.unobserve(e.target);
+                    }
+                });
+            },{threshold:0.3});
+            radarObserver.observe(radarCtx.parentElement);
+        }
+    </script>
+
+</body>
+</html>

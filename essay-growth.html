@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>成长思考 - 铝的生活碎记</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="overlay" id="overlay"></div>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">铝的生活碎记</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">首页</a></li><li><a href="about.html">关于我</a></li>
+            <li><a href="campus.html">校园日常</a></li><li><a href="hobbies.html">兴趣爱好</a></li>
+            <li><a href="essays.html">生活随笔</a></li><li><a href="contact.html">留言联系</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="菜单"><span></span><span></span><span></span></button>
+    </nav>
+
+    <a href="index.html" class="home-btn-top">🏠 返回首页</a>
+
+    <section class="section food" id="growthEssay">
+        <div class="breadcrumb">
+            <a href="index.html">首页</a><span>›</span><a href="essays.html">生活随笔</a><span>›</span>成长思考
+        </div>
+
+        <h2 class="section-title">🌱 成长思考</h2>
+        <p class="section-subtitle">关于学习、生活和未来的思考——在迷茫中寻找方向，在反思中获得力量</p>
+
+        <div class="essay-list-page">
+
+            <!-- 随笔1 -->
+            <div class="essay-list-item">
+                <p class="essay-date">📅 2026年5月20日 · 周二晴</p>
+                <h4>大二快结束了</h4>
+                <p class="essay-summary">填完最后一门选修课的期末作业，突然意识到大二只剩一个月。翻看这一年的日记本，从第一页的"好迷茫"到最近几页的"今天学会了用Spark做数据分析"，我好像真的长大了一点。大学不是让你变完美的地方，而是让你认清自己然后接纳自己的地方。</p>
+                <button class="read-more-btn" onclick="toggleEssay(this)">📖 阅读全文</button>
+                <div class="essay-full-content">
+                    <p>填完最后一门选修课的期末作业，合上电脑的那一刻，突然意识到：大二只剩一个月了。</p>
+                    <p>我翻出这一年的日记本，从第一页开始看。去年九月开学时写的："大二了，还是好迷茫，不知道自己想做什么。" 十月份："数据库有点难，但好像慢慢上手了。" 今年一月："期末考完，觉得这学期有进步。" 四月："今天用Spark跑通了一个数据分析流程，好有成就感！"</p>
+                    <p>一页一页翻下来，我能清晰地看到自己的变化。不是剧变，是一种缓慢的、不仔细看都察觉不到的成长。就像窗外的梧桐树——每天路过都没发现什么不同，但对比大一的照片，它已经长高了一大截。</p>
+                    <p>大二这一年，我最大的收获不是学会了多少技术，而是慢慢想明白了一件事：大学不是让你变完美的地方，而是让你认清自己然后接纳自己的地方。我不需要成为最优秀的那一个，我只需要比昨天的自己进步一点点。</p>
+                </div>
+            </div>
+
+            <!-- 随笔2 -->
+            <div class="essay-list-item">
+                <p class="essay-date">📅 2026年4月8日 · 周一多云</p>
+                <h4>关于"慢一点"这件事</h4>
+                <p class="essay-summary">身边的同学有的在卷绩点、有的在卷比赛、有的在卷实习。我有时候也会焦虑——我是不是太慢了？但后来想通了：每个人都有自己的节奏。有人22岁就毕业了，但等了5年才找到好工作；有人25岁才毕业，但一毕业就找到了热爱的事业。慢慢来，比较快。</p>
+                <button class="read-more-btn" onclick="toggleEssay(this)">📖 阅读全文</button>
+                <div class="essay-full-content">
+                    <p>焦虑是这个时代的流行病，大学生群体尤其严重。</p>
+                    <p>打开朋友圈：A同学拿了数学建模国奖，B同学去了大厂实习，C同学雅思7.5准备出国。而我在干什么？我在用Python画我的每月消费饼图，在给宿舍桌面的多肉植物浇水，在写这篇关于"慢一点"的随笔。</p>
+                    <p>有一段时间我真的挺焦虑的。觉得自己不够努力、不够优秀、不够"卷"。但后来有一天在散步的时候突然想通了——我为什么要用别人的赛道来衡量自己的速度？</p>
+                    <p>我在日记本上写了一段话：有人22岁就毕业了，但等了5年才找到好工作；有人25岁才毕业，但一毕业就找到了热爱的事业。有人一毕业就年薪百万，但过得并不快乐；有人选择gap year去流浪，却找到了人生的方向。每个人都有自己的时区。你只需要在自己的轨道上，匀速前行。</p>
+                    <p>这段话后来被我抄在了手机备忘录里，焦虑的时候就翻出来看一遍。</p>
+                </div>
+            </div>
+
+            <!-- 随笔3 -->
+            <div class="essay-list-item">
+                <p class="essay-date">📅 2026年3月5日 · 周四阴</p>
+                <h4>写给大三的自己</h4>
+                <p class="essay-summary">大二下学期开学那天，我给一年后的自己写了封信。大三的段祥铝，你好吗？你有没有变得更勇敢一点、更笃定一点？你有没有坚持写随笔、坚持散步、坚持用代码记录生活？不管答案是什么，都希望你不要忘记：平凡的日子也值得被认真对待。</p>
+                <button class="read-more-btn" onclick="toggleEssay(this)">📖 阅读全文</button>
+                <div class="essay-full-content">
+                    <p>开学那天晚上，我在手账本上写了一封信。收件人是"大三的段祥铝"。</p>
+                    <p>我写道：</p>
+                    <p>"嗨，大三的我。你现在正在读这封信的时候，应该是2027年的春天了吧。大二的我坐在宿舍的台灯下给你写这封信，窗外正下着昆明的春雨。</p>
+                    <p>你现在怎么样了？专业课更难了吗？你还在坚持每天散步的习惯吗？你还在用Python把生活里的数据画成图吗？你还在睡前写几行随笔吗？你有没有变得更勇敢一点、更笃定一点？</p>
+                    <p>如果我猜得没错，你应该还是会偶尔焦虑、偶尔迷茫。没关系，大二的我已经接受了这一点——迷茫是成长的常态，焦虑说明你在乎。</p>
+                    <p>但不管怎样，请你一定不要忘记一件事：平凡的日子也值得被认真对待。这是大二的我花了很长时间才想明白的道理。用心过好的每一天，就是最好的人生。</p>
+                    <p>好了，祝你一切顺利。我们明年三月见。"</p>
+                    <p>写完这封信，我把它夹在了日记本的最后几页。等大三开学那天，我会翻出来读的。</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="back-link-row"><a href="essays.html">← 返回生活随笔</a></div>
+    </section>
+
+    <footer class="footer">
+        <p class="copyright">©2026 段祥铝 个人生活记录网站</p>
+        <p class="info">学号：23110941054 | 数据科学与大数据技术专业</p>
+        <p class="tech">网站技术：HTML + CSS + 原生 JavaScript</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+
+    <script>
+        const navbar=document.getElementById('navbar'),backToTop=document.getElementById('backToTop');
+        window.addEventListener('scroll',function(){
+            if(window.scrollY>60)navbar.classList.add('scrolled');else navbar.classList.remove('scrolled');
+            if(window.scrollY>500)backToTop.classList.add('visible');else backToTop.classList.remove('visible');
+        });
+        backToTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+        const hamburger=document.getElementById('hamburger'),navLinks=document.getElementById('navLinks'),overlay=document.getElementById('overlay');
+        hamburger.addEventListener('click',function(){
+            hamburger.classList.toggle('active');navLinks.classList.toggle('active');overlay.classList.toggle('active');
+            document.body.style.overflow=navLinks.classList.contains('active')?'hidden':'';
+        });
+        overlay.addEventListener('click',function(){
+            hamburger.classList.remove('active');navLinks.classList.remove('active');overlay.classList.remove('active');
+            document.body.style.overflow='';
+        });
+        function closeMenu(){hamburger.classList.remove('active');navLinks.classList.remove('active');overlay.classList.remove('active');document.body.style.overflow='';}
+        function toggleEssay(btn){
+            const full=btn.nextElementSibling;
+            if(full.classList.contains('visible')){
+                full.classList.remove('visible');btn.textContent='📖 阅读全文';btn.classList.remove('expanded');
+            }else{
+                full.classList.add('visible');btn.textContent='📕 收起全文';btn.classList.add('expanded');
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>兴趣爱好 - 铝的生活碎记</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- 遮罩层（手机端菜单用） -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- 顶部导航栏 -->
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">铝的生活碎记</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="about.html">关于我</a></li>
+            <li><a href="campus.html">校园日常</a></li>
+            <li><a href="hobbies.html" class="active-page">兴趣爱好</a></li>
+            <li><a href="essays.html">生活随笔</a></li>
+            <li><a href="contact.html">留言联系</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="菜单">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- 兴趣爱好记录 -->
+    <section class="section hobbies" id="hobbies">
+        <h2 class="section-title">兴趣爱好</h2>
+        <p class="section-subtitle">生活中的热爱，让平凡的日子闪闪发光</p>
+        <div class="hobby-grid">
+            <a href="hobby-leisure.html" class="hobby-card" style="display:block; text-decoration:none; color:inherit;">
+                <div class="hobby-icon">🎵</div>
+                <h4>休闲爱好 <span style="font-size:0.7rem;color:var(--sky-blue);">→ 探索我的小确幸</span></h4>
+                <p>听歌、散步、看纪录片、摄影——点击卡片看看我的独处时光，每一首循环的歌都是心情的备忘录。</p>
+            </a>
+            <a href="hobby-niche.html" class="hobby-card" style="display:block; text-decoration:none; color:inherit;">
+                <div class="hobby-icon">📊</div>
+                <h4>小众爱好 <span style="font-size:0.7rem;color:var(--sky-blue);">→ 探索专属小乐趣</span></h4>
+                <p>整理书单、收集治愈文案、用 Python 做数据可视化——点击卡片看看我的专属精神角落。</p>
+            </a>
+            <a href="hobby-habits.html" class="hobby-card" style="display:block; text-decoration:none; color:inherit;">
+                <div class="hobby-icon">🌙</div>
+                <h4>闲暇习惯 <span style="font-size:0.7rem;color:var(--sky-blue);">→ 慢下来的美好</span></h4>
+                <p>睡前随笔、宿舍整理、治愈小物——点击卡片看看我如何在独处中沉淀自己。</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p class="copyright">©2026 段祥铝 个人生活记录网站</p>
+        <p class="info">学号：23110941054 | 数据科学与大数据技术专业</p>
+        <p class="tech">网站技术：HTML + CSS + 原生 JavaScript</p>
+    </footer>
+
+    <!-- 回到顶部按钮 -->
+    <button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 60) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+            if (window.scrollY > 500) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+
+        backToTop.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        const overlay = document.getElementById('overlay');
+
+        hamburger.addEventListener('click', function() {
+            hamburger.classList.toggle('active');
+            navLinks.classList.toggle('active');
+            overlay.classList.toggle('active');
+            document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
+        });
+
+        overlay.addEventListener('click', function() {
+            hamburger.classList.remove('active');
+            navLinks.classList.remove('active');
+            overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+
+        function closeMenu() {
+            hamburger.classList.remove('active');
+            navLinks.classList.remove('active');
+            overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+    </script>
+
+</body>
+</html>

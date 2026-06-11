@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小众爱好 - 铝的生活碎记</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="overlay" id="overlay"></div>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">铝的生活碎记</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="about.html">关于我</a></li>
+            <li><a href="campus.html">校园日常</a></li>
+            <li><a href="hobbies.html">兴趣爱好</a></li>
+            <li><a href="essays.html">生活随笔</a></li>
+            <li><a href="contact.html">留言联系</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="菜单">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <a href="index.html" class="home-btn-top" title="返回首页">🏠 返回首页</a>
+
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">✕</button>
+        <img src="" alt="大图查看" id="lightboxImg">
+    </div>
+
+    <section class="section food" id="niche">
+        <div class="breadcrumb">
+            <a href="index.html">首页</a><span>›</span><a href="hobbies.html">兴趣爱好</a><span>›</span>小众爱好
+        </div>
+
+        <!-- 头部横幅 -->
+        <div class="food-banner">
+            <img src="https://picsum.photos/seed/niche-banner/1000/430" alt="书架笔记本代码" loading="lazy">
+            <div class="banner-overlay">
+                <h2>📚 我的专属小乐趣</h2>
+                <p>书单 · 文案 · 代码 —— 藏在日常里的精神角落</p>
+            </div>
+        </div>
+
+        <div class="food-cat-nav">
+            <a href="#books">📖 书单收集</a>
+            <a href="#quotes">✍️ 文案摘抄</a>
+            <a href="#dataviz">📊 数据小实验</a>
+        </div>
+
+        <!-- ===== 板块1：书单收集 ===== -->
+        <h3 class="food-section-title" id="books">📖 书单收集</h3>
+        <p class="section-subtitle">每年给自己列一份书单，认真读完每一本书是对自己最好的投资</p>
+
+        <!-- 年度精选 -->
+        <h4 style="text-align:center;color:var(--text-black);margin-bottom:20px;font-size:1rem;">📋 2026年度阅读书单（持续更新中）</h4>
+        <div class="food-grid">
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/book1/800/600')">
+                <img src="https://picsum.photos/seed/book1/400/300" alt="平凡的世界" loading="lazy">
+                <div class="food-info">
+                    <h4>📖 《平凡的世界》</h4>
+                    <p style="font-size:0.82rem;color:#888;">路遥 · 人民文学出版社</p>
+                    <p>一部中国城乡社会变迁的史诗。"生活不能等待别人来安排，要自己去争取和奋斗。"</p>
+                    <span class="food-tag">⭐ 年度最爱</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/book2/800/600')">
+                <img src="https://picsum.photos/seed/book2/400/300" alt="你当像鸟飞往你的山" loading="lazy">
+                <div class="food-info">
+                    <h4>🕊️ 《你当像鸟飞往你的山》</h4>
+                    <p style="font-size:0.82rem;color:#888;">塔拉·韦斯特弗 · 南海出版公司</p>
+                    <p>教育如何重塑一个人的命运。"你可以爱一个人，但仍然选择和他说再见。"</p>
+                    <span class="food-tag">⭐ 震撼心灵</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/book3/800/600')">
+                <img src="https://picsum.photos/seed/book3/400/300" alt="活着" loading="lazy">
+                <div class="food-info">
+                    <h4>🌾 《活着》</h4>
+                    <p style="font-size:0.82rem;color:#888;">余华 · 作家出版社</p>
+                    <p>一个普通人在大时代中的浮沉。"人是为活着本身而活着，而不是为了活着之外的任何事物。"</p>
+                    <span class="food-tag">⭐ 经典重读</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/book4/800/600')">
+                <img src="https://picsum.photos/seed/book4/400/300" alt="Python数据科学手册" loading="lazy">
+                <div class="food-info">
+                    <h4>🐍 《Python数据科学手册》</h4>
+                    <p style="font-size:0.82rem;color:#888;">Jake VanderPlas · 人民邮电出版社</p>
+                    <p>数据科学必备工具书，NumPy/Pandas/Matplotlib/Scikit-Learn全覆盖，案头常翻常新</p>
+                    <span class="food-tag">⭐ 专业必读</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/book5/800/600')">
+                <img src="https://picsum.photos/seed/book5/400/300" alt="把时间当作朋友" loading="lazy">
+                <div class="food-info">
+                    <h4>⏳ 《把时间当作朋友》</h4>
+                    <p style="font-size:0.82rem;color:#888;">李笑来 · 电子工业出版社</p>
+                    <p>不是时间管理，而是自我管理。"所有学习上的成功，都只靠两件事：策略和坚持。"</p>
+                    <span class="food-tag">⭐ 认知升级</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/book6/800/600')">
+                <img src="https://picsum.photos/seed/book6/400/300" alt="小王子" loading="lazy">
+                <div class="food-info">
+                    <h4>🌹 《小王子》</h4>
+                    <p style="font-size:0.82rem;color:#888;">圣埃克苏佩里 · 人民文学出版社</p>
+                    <p>每次重读都有新的感受。"真正重要的东西，用眼睛是看不见的，只有用心才能看清楚。"</p>
+                    <span class="food-tag">⭐ 治愈之书</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== 板块2：文案摘抄 ===== -->
+        <h3 class="food-section-title" id="quotes">✍️ 文案摘抄</h3>
+        <p class="section-subtitle">收集那些击中内心的句子——这是我的精神急救箱</p>
+
+        <div class="knowledge-sections" style="max-width:900px;width:100%;">
+            <!-- 文案卡片手写风格 -->
+            <div class="knowledge-block" style="border-left-color:#e8a64c;">
+                <div class="block-icon">📝</div>
+                <h3 style="color:#b45309;">关于独处</h3>
+                <p style="font-size:1.05rem;line-height:2;color:#555;font-style:italic;">
+                    "独处不是孤独，而是一个人的清欢。<br>
+                    在安静中，听见自己内心的声音；<br>
+                    在独行中，找到属于自己的节奏。<br>
+                    那些无人问津的时光，<br>
+                    恰恰是塑造一个人最好的时光。"
+                </p>
+                <p style="font-size:0.8rem;color:#aaa;margin-top:12px;">—— 2026年3月 · 写于图书馆靠窗的座位</p>
+            </div>
+
+            <div class="knowledge-block" style="border-left-color:#6bc4a6;">
+                <div class="block-icon">🌿</div>
+                <h3 style="color:#2d6a4f;">关于成长</h3>
+                <p style="font-size:1.05rem;line-height:2;color:#555;font-style:italic;">
+                    "慢慢来，比较快。<br>
+                    不要因为别人都在交卷，<br>
+                    就乱写自己的答案。<br>
+                    每个人都有自己的时区，<br>
+                    你只需要在自己的轨道上，匀速前行。"
+                </p>
+                <p style="font-size:0.8rem;color:#aaa;margin-top:12px;">—— 2026年4月 · 期末季勉励自己</p>
+            </div>
+
+            <div class="knowledge-block" style="border-left-color:#8b5cf6;">
+                <div class="block-icon">✨</div>
+                <h3 style="color:#5b21b6;">关于热爱</h3>
+                <p style="font-size:1.05rem;line-height:2;color:#555;font-style:italic;">
+                    "一定要爱着点什么，<br>
+                    恰似草木对光阴的钟情。<br>
+                    生活大多时候是重复和琐碎的，<br>
+                    但那些小小的热爱——<br>
+                    一本书、一首歌、一行代码、一次日落，<br>
+                    会让平凡的日子闪闪发光。"
+                </p>
+                <p style="font-size:0.8rem;color:#aaa;margin-top:12px;">—— 2026年5月 · 散步时有感而发</p>
+            </div>
+
+            <div class="knowledge-block" style="border-left-color:#4da6d9;">
+                <div class="block-icon">💭</div>
+                <h3 style="color:#1d4ed8;">关于大学</h3>
+                <p style="font-size:1.05rem;line-height:2;color:#555;font-style:italic;">
+                    "大学四年，<br>
+                    一半用来学知识，一半用来认识自己。<br>
+                    不必急于成为别人眼中的'优秀'，<br>
+                    你只需要成为让自己喜欢的样子。<br>
+                    在洋浦的每一天，都是限量版。"
+                </p>
+                <p style="font-size:0.8rem;color:#aaa;margin-top:12px;">—— 2026年6月 · 大二即将结束时</p>
+            </div>
+        </div>
+
+        <!-- ===== 板块3：数据小实验 ===== -->
+        <h3 class="food-section-title" id="dataviz">📊 数据小实验</h3>
+        <p class="section-subtitle">把大数据专业变成生活里的趣味实验 —— 用 Python 记录身边的数据</p>
+
+        <div class="food-grid">
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/viz1/800/600')">
+                <img src="https://picsum.photos/seed/viz1/400/300" alt="本月支出分析" loading="lazy">
+                <div class="food-info">
+                    <h4>💰 月度消费可视化</h4>
+                    <p>用 Pandas + Matplotlib 分析每月支出，占比最高的是食堂(42%)和奶茶(18%)。果然是恩格尔系数极高的大学生活 😂</p>
+                    <span class="food-tag">🐍 Python</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/viz2/800/600')">
+                <img src="https://picsum.photos/seed/viz2/400/300" alt="每日步数趋势" loading="lazy">
+                <div class="food-info">
+                    <h4>🚶 学期步数趋势</h4>
+                    <p>用手机健康数据画了每周步数折线图——考试周步数骤降，周末探店日破20000。数据不会说谎！</p>
+                    <span class="food-tag">🐍 Python</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/viz3/800/600')">
+                <img src="https://picsum.photos/seed/viz3/400/300" alt="课程成绩雷达图" loading="lazy">
+                <div class="food-info">
+                    <h4>📐 课程成绩雷达图</h4>
+                    <p>用 Matplotlib 雷达图对比各科成绩——数据库和Python突出，英语和体育有待加强。可视化让短板一目了然</p>
+                    <span class="food-tag">🐍 Python</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/viz4/800/600')">
+                <img src="https://picsum.photos/seed/viz4/400/300" alt="歌单词云" loading="lazy">
+                <div class="food-info">
+                    <h4>☁️ 歌单歌词词云</h4>
+                    <p>爬取了年度歌单里100首歌的歌词，用 WordCloud 生成词云——"世界""时光""远方"是出现最多的词</p>
+                    <span class="food-tag">🐍 Python</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/viz5/800/600')">
+                <img src="https://picsum.photos/seed/viz5/400/300" alt="豆瓣评分分布" loading="lazy">
+                <div class="food-info">
+                    <h4>🎬 观影评分分布</h4>
+                    <p>用 Seaborn 画了所看纪录片评分的直方图——主要集中在8.5-9.5之间，果然我偏爱高分纪录片</p>
+                    <span class="food-tag">🐍 Python</span>
+                </div>
+            </div>
+            <div class="food-card" onclick="openLightbox('https://picsum.photos/seed/viz6/800/600')">
+                <img src="https://picsum.photos/seed/viz6/400/300" alt="天气数据" loading="lazy">
+                <div class="food-info">
+                    <h4>🌤️ 昆明天气分析</h4>
+                    <p>爬了昆明一年的天气数据做可视化——年均温18°C，晴天超过280天，名副其实的"春城"</p>
+                    <span class="food-tag">🐍 Python</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 感悟 -->
+        <div class="knowledge-sections" style="max-width:900px;width:100%;margin-top:40px;">
+            <div class="knowledge-block">
+                <div class="block-icon">💡</div>
+                <h3>关于这些小众爱好</h3>
+                <ul>
+                    <li><strong>书单收集不只是"标记已读"：</strong>每读完一本书，我会在书扉页写上读完的日期和一句话感受。很多年后翻开，每一本书都是一个时间胶囊。</li>
+                    <li><strong>摘抄是我对抗遗忘的方式：</strong>手机备忘录里存了上百条碎片化感悟，整理出来写成完整段落的过程，本身就是一种治愈。</li>
+                    <li><strong>数据小实验让专业变得有趣：</strong>不是在完成作业，而是在解答自己提出的问题。用代码画出来的每一张图，都让我觉得这个专业选对了。</li>
+                </ul>
+                <div class="highlight-box">
+                    💬 <strong>写给自己：</strong>不是所有爱好都要"有用"。整理书单、摘抄文案、画数据图表——这些看似"小众"的事情，构成了我精神世界里最柔软也最坚实的部分。它们让我在忙碌的课业之外，始终保持着对生活的好奇和热爱。
+                </div>
+            </div>
+        </div>
+
+        <div class="back-link-row">
+            <a href="hobbies.html">← 返回兴趣爱好</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p class="copyright">©2026 段祥铝 个人生活记录网站</p>
+        <p class="info">学号：23110941054 | 数据科学与大数据技术专业</p>
+        <p class="tech">网站技术：HTML + CSS + 原生 JavaScript</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 60) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+            if (window.scrollY > 500) backToTop.classList.add('visible');
+            else backToTop.classList.remove('visible');
+        });
+        backToTop.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        const overlay = document.getElementById('overlay');
+        hamburger.addEventListener('click', function() {
+            hamburger.classList.toggle('active'); navLinks.classList.toggle('active'); overlay.classList.toggle('active');
+            document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
+        });
+        overlay.addEventListener('click', function() {
+            hamburger.classList.remove('active'); navLinks.classList.remove('active'); overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+        function closeMenu() {
+            hamburger.classList.remove('active'); navLinks.classList.remove('active'); overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightboxImg');
+        const lightboxClose = document.getElementById('lightboxClose');
+        function openLightbox(src) {
+            lightboxImg.src = src; lightbox.classList.add('active'); document.body.style.overflow = 'hidden';
+        }
+        lightboxClose.addEventListener('click', function() {
+            lightbox.classList.remove('active'); document.body.style.overflow = '';
+        });
+        lightbox.addEventListener('click', function(e) {
+            if (e.target === lightbox) { lightbox.classList.remove('active'); document.body.style.overflow = ''; }
+        });
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+                lightbox.classList.remove('active'); document.body.style.overflow = '';
+            }
+        });
+    </script>
+
+</body>
+</html>

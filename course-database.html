@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数据库原理 - 铝的生活碎记</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="overlay" id="overlay"></div>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">铝的生活碎记</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="about.html">关于我</a></li>
+            <li><a href="campus.html">校园日常</a></li>
+            <li><a href="hobbies.html">兴趣爱好</a></li>
+            <li><a href="essays.html">生活随笔</a></li>
+            <li><a href="contact.html">留言联系</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="菜单">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <section class="section course-detail" id="course">
+        <div class="breadcrumb">
+            <a href="index.html">首页</a><span>›</span><a href="campus.html">校园日常</a><span>›</span><a href="courses.html">课堂学习</a><span>›</span>数据库原理
+        </div>
+
+        <div class="course-header">
+            <span class="course-badge">🗄️ 专业基础课</span>
+            <h2 class="section-title">数据库原理</h2>
+            <p>理解数据存储的本质，构建高效可靠的数据底座</p>
+        </div>
+
+        <div class="knowledge-sections">
+
+            <!-- 知识内容 -->
+            <div class="knowledge-block">
+                <div class="block-icon">📖</div>
+                <h3>一、知识内容</h3>
+                <ul>
+                    <li><strong>关系型数据库基础：</strong>表、行、列、主键、外键的基本概念与关系模型</li>
+                    <li><strong>SQL 核心语法：</strong>SELECT 查询、WHERE 条件过滤、JOIN 多表联查、GROUP BY 分组、ORDER BY 排序</li>
+                    <li><strong>数据库设计：</strong>ER 图设计、三大范式（1NF / 2NF / 3NF）、反范式化权衡</li>
+                    <li><strong>约束与索引：</strong>主键约束、唯一约束、外键约束、B+树索引原理与性能优化</li>
+                    <li><strong>事务与并发：</strong>ACID 特性、事务隔离级别、锁机制基础</li>
+                    <li><strong>MySQL 实战：</strong>建库建表、数据导入导出、慢查询分析、备份与恢复</li>
+                </ul>
+            </div>
+
+            <!-- 学习方法 -->
+            <div class="knowledge-block">
+                <div class="block-icon">💡</div>
+                <h3>二、学习方法</h3>
+                <ul>
+                    <li><strong>SQL 刷题：</strong>在 LeetCode 和牛客网上刷 SQL 题，从简单到困难循序渐进</li>
+                    <li><strong>亲手建库：</strong>设计一个"学生选课系统"或"图书管理系统"，从 ER 图到建表到查询全部走一遍</li>
+                    <li><strong>对比学习：</strong>将 SQL 查询与 Pandas 操作做对比，理解不同工具的异同</li>
+                    <li><strong>画图理解：</strong>遇到复杂的多表 JOIN，先在纸上画出表之间的关系草图</li>
+                    <li><strong>多看执行计划：</strong>用 EXPLAIN 分析查询性能，培养优化意识</li>
+                </ul>
+                <div class="highlight-box">
+                    💬 <strong>个人心得：</strong>数据库的核心是"设计"而非"查询"。表结构设计得好，查询自然简单高效；设计得不好，再复杂的 SQL 也难以弥补。
+                </div>
+            </div>
+
+            <!-- 学习感悟 -->
+            <div class="knowledge-block">
+                <div class="block-icon">✍️</div>
+                <h3>三、学习感悟</h3>
+                <ul>
+                    <li>最初觉得 SQL 只是一堆 SELECT 语句，后来才明白，数据库设计的思想才是这门课的精髓</li>
+                    <li>第一次手写一个五表联查并看到正确结果时，在机房兴奋地拍了一下桌子（然后被旁边同学白了一眼）</li>
+                    <li>范式理论虽然枯燥，但当自己设计的表出现数据冗余和更新异常时，才真正理解了"规范化"的意义</li>
+                    <li>数据库给我的启发是：做事和建表一样，前期规划比后期修补重要得多</li>
+                    <li>作为大数据专业的学生，数据库是后续学习 Hive、Spark SQL 等技术的基础，一定要打牢</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p class="copyright">©2026 段祥铝 个人生活记录网站</p>
+        <p class="info">学号：23110941054 | 数据科学与大数据技术专业</p>
+        <p class="tech">网站技术：HTML + CSS + 原生 JavaScript</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 60) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+            if (window.scrollY > 500) backToTop.classList.add('visible');
+            else backToTop.classList.remove('visible');
+        });
+        backToTop.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        const overlay = document.getElementById('overlay');
+        hamburger.addEventListener('click', function() {
+            hamburger.classList.toggle('active');
+            navLinks.classList.toggle('active');
+            overlay.classList.toggle('active');
+            document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
+        });
+        overlay.addEventListener('click', function() {
+            hamburger.classList.remove('active');
+            navLinks.classList.remove('active');
+            overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+        function closeMenu() {
+            hamburger.classList.remove('active');
+            navLinks.classList.remove('active');
+            overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+    </script>
+
+</body>
+</html>
